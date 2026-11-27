@@ -10,11 +10,40 @@
       "source": "/noturno",
       "destination": "/livro/Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
       "permanent": false
+    },
+    {
+      "source": "/mestre",
+      "destination": "/guia/Ciclo-Maldito-Guia-do-Mestre.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/guia",
+      "destination": "/guia/Ciclo-Maldito-Guia-do-Mestre.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/mestre/leitura",
+      "destination": "/guia/html/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/mestre/folhas",
+      "destination": "/guia/Ciclo-Maldito-Folhas-para-a-Mesa.pdf",
+      "permanent": false
     }
   ],
   "headers": [
     {
       "source": "/livro/:arquivo*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/guia/:arquivo*",
       "headers": [
         {
           "key": "Cache-Control",

@@ -9,6 +9,16 @@ Material de mesa de um sistema de RPG de Jujutsu Kaisen, para um server de guild
 
 Os dois arquivos são publicados pela Vercel a partir da branch `main` deste repositório. A edição e os hashes ficam em `livro/EDICAO-ATUAL.json`.
 
+## Guia do Mestre
+
+Edição 230, com 435 páginas, dez mini-sumários, 22 ilustrações narrativas e oito novos esquemas.
+
+- [Ler o Guia do Mestre](https://ciclo-maldito.vercel.app/mestre).
+- [Ler o Guia em HTML](https://ciclo-maldito.vercel.app/mestre/leitura).
+- [Folhas para a mesa](https://ciclo-maldito.vercel.app/mestre/folhas).
+
+O Guia complementa o Livro de Regras. Seus inimigos e estudos experimentais mantêm os avisos de escopo. A revisão editorial e os limites ficam em `guia/REVISAO-DA-EDICAO.md`; a edição e o hash, em `guia/EDICAO-ATUAL.json`.
+
 > ## Este repositório é ARTEFATO, e não fonte
 >
 > **Nada aqui é editado à mão.** Tudo é cópia, recortada do repositório de trabalho quando uma versão fecha.

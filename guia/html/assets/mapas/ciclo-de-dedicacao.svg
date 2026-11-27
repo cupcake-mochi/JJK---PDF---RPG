@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220">
+ <rect width="760" height="220" fill="#f8f1f4"/><text x="20" y="30" font-family="Barlow Condensed" font-size="23" fill="#9e2358">UM CICLO COMUM DE SETE DIAS</text>
+ <g font-family="Arial" fill="#251727">
+ <rect x="20" y="50" width="220" height="100" fill="white"/><rect x="270" y="50" width="220" height="100" fill="white"/><rect x="520" y="50" width="220" height="100" fill="white"/>
+ <g font-size="20" font-weight="bold"><text x="35" y="80">28 h novas</text><text x="285" y="80">Use as antigas antes</text><text x="535" y="80">Só as novas livres</text></g>
+ <g font-size="17"><text x="35" y="110">+ saldo antigo ainda válido</text><text x="35" y="134">Uma conta por ficha.</text><text x="285" y="110">Anote gasto e origem.</text><text x="285" y="134">Expiram ao fechar o ciclo.</text><text x="535" y="110">vão ao próximo ciclo.</text><text x="535" y="134">Elas passam uma vez.</text></g>
+ <text x="20" y="181" font-size="17">Horas reservadas continuam no registro do trabalho em conferência.</text>
+ <text x="20" y="205" font-size="17">O trabalho já feito permanece no projeto; não volta a ser hora livre.</text></g>
+ <g fill="#9e2358"><path d="M246 94h14v-6l9 12-9 12v-6h-14z"/><path d="M496 94h14v-6l9 12-9 12v-6h-14z"/></g></svg>
