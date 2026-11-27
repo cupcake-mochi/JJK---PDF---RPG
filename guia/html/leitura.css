@@ -38,3 +38,7 @@ p.historico{border:1px solid #ded4d9;border-left:4px solid #9e2358;background:#f
 
 /* PAUSAS 231 */
 .editorial231{margin:2rem auto;max-width:650px;break-inside:avoid}.janela-231{position:relative;overflow:hidden;width:100%}.janela-231 img{position:absolute;display:block;height:auto;margin:0}.editorial231 figcaption{font-size:.78rem;line-height:1.4;color:#65545f;margin-top:.6rem}
+
+/* REVISAO VISUAL 232: legenda vinculada à arte, sem alterar a largura das regras. */
+.abertura229 figcaption,.editorial-pausa figcaption,.editorial230 figcaption,.editorial231 figcaption{text-align:center}
+.editorial231.nota-acordo232{max-width:450px}

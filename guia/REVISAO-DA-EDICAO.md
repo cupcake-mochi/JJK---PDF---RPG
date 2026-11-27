@@ -1,33 +1,33 @@
-# Registro 231 — Espaços vazios, imagens e revisão final
+# Registro 232 — revisão visual integral
 
-27/11/2026. O pedido desta rodada foi ocupar vazios grandes, como o da página 41, buscar as mesmas cenas em português ou inglês e revisar a entrega ao final. O Guia passou a ter 38 novas pausas ilustradas em áreas que já estavam vazias. Não foram acrescentadas páginas nem alteradas regras.
+27/11/2026. Edição de 435 páginas. PDF: `08 - Diagramacao do Guia/output/pdf/Ciclo-Maldito-Guia-do-Mestre-Pre-1.0-R68-232.pdf`.
 
-## Entrega
+## Espaços em branco
 
-- PDF: `08 - Diagramacao do Guia/output/pdf/Ciclo-Maldito-Guia-do-Mestre-Pre-1.0-R68-231.pdf`, 435 páginas. Edição 230 preservada.
-- HTML: `07 - Edicao de Leitura/edicao-integrada-136/index.html`.
-- Dez mini-sumários com 67 entradas mantidos; sumário geral com 83 entradas.
-- 60 inserções narrativas no total, além de oito esquemas acrescentados na edição anterior e dos mapas existentes. São cenas reutilizadas e novos recortes, não 60 desenhos inéditos.
-- Novas imagens nas páginas 15, 22, 41, 42, 46, 49, 53, 54, 55, 62, 88, 96, 151, 154, 165, 173, 184, 203, 206, 211, 217, 232, 237, 259, 285, 290, 293, 296, 303, 317, 349, 364, 369, 371, 377, 392, 402, 415.
+As 435 páginas da edição 231 foram examinadas em 73 painéis, incluindo páginas sem figuras, aberturas, fichas e apêndices. Os espaços para escrita nas fichas e o respiro das dez aberturas são intencionais. Páginas de consulta conservam algumas áreas maiores para manter tabelas e blocos completos. Não foi acrescentada arte apenas para preencher essas áreas.
 
-As imagens foram escolhidas por relação com o assunto e inseridas abaixo dos blocos existentes, mantendo espaço entre texto, figura, legenda e rodapé. Os campos das folhas destinados a preenchimento permaneceram livres. As cenas da obra não substituem as fichas dos exemplos nem definem números das regras.
+Os intervalos de maior atenção foram 32–33, 111–112, 266–267, 379–380 e 429–431. A composição de consulta mantém blocos inteiros; não se constatou perda de texto. A tabela do glossário continua em 429–430, com cabeçalho repetido. Os espaços remanescentes não foram declarados defeitos nem eliminados por redução da fonte.
 
-## Idiomas das imagens
+## Posição de cada imagem
 
-Foi localizada a tradução oficial brasileira no [MANGA Plus](https://mangaplus.shueisha.co.jp/viewer/1009184). O leitor mostrou as páginas, mas as tentativas normais de salvar não forneceram arquivos de imagem utilizáveis nesta sessão. Uma cópia em inglês examinada tinha cortes e marca d’água e foi rejeitada. **Nenhuma imagem foi substituída por tradução**: manteve-se o japonês, conforme a alternativa autorizada pelo usuário. Isso não significa que a tradução não exista.
+Conferidas 60 inserções narrativas, oito esquemas, dez mapas e a capa. Nenhuma figura cobre regras, invade a coluna ao lado ou atravessa uma tabela. As dez aberturas e seus mini-sumários permanecem no livro.
 
-Os originais japoneses vêm da [prévia oficial da Shueisha](https://www.shonenjump.com/p/sp/1807/jujutsu/), com os créditos de Gege Akutami / Shueisha e página de origem nas legendas. Os arquivos fontes não foram retocados; os enquadramentos são da diagramação. Histórico da pesquisa: `apoio-espacos-idiomas-231/pesquisa-idiomas231.json`.
+Correções realizadas:
 
-## Revisão final
+- Legendas das 60 inserções narrativas centralizadas sob as imagens; a distância de oito pontos entre arte e legenda foi preservada.
+- Páginas 19 e 29: as legendas agora identificam a seção que vem a seguir. Isso evita associar a figura ao exemplo anterior, sem separar o título de sua explicação.
+- Página 377: nota manuscrita reduzida de 487,56 para 340 pontos de largura no PDF e limitada a 450 pixels no HTML. A fonte original foi preservada; a redução evita sua ampliação excessiva, sem prometer aumento de resolução.
 
-Foram examinadas visualmente 107 páginas: as 38 alteradas e suas vizinhas, distribuídas em 18 painéis, com ampliações adicionais. A revisão corrigiu uma imagem pequena demais na página 285 e uma margem herdada que deslocava os recortes no HTML. Após a correção, a página 285 e as imagens do HTML foram conferidas novamente. As outras 434 páginas ficaram idênticas, pixel a pixel, à prévia já inspecionada.
+O inventário individual está em `apoio-pente-fino-232/inventario-visual-final232.json`. O registro inicial e as decisões estão na mesma pasta.
 
-As 435 páginas passaram pela comparação de geometria e de pixels: todo o conteúdo anterior às novas ilustrações manteve posição, tamanho e aparência. Permaneceram os 1.079 destinos, 100 marcadores, dez aberturas e todos os textos. As 100 fontes de redação ficaram intactas. Não houve palavra ausente na conferência por unidade, sobreposição nem bloco fora das margens. As tabelas do Amontoado continuam juntas na página 9; a comparação entre níveis 1 e 20 continua inteira na página 61. A única tabela longa já dividida continua sendo o glossário, com cabeçalho repetido.
+## Revisão após os ajustes
 
-No HTML, as 38 novas figuras foram conferidas em 390 e 1.180 pixels de largura: imagens carregadas, enquadramentos contidos e legendas sem sobreposição. O sumário e os links locais foram novamente validados. As seis folhas para impressão foram extraídas e comparadas com as páginas correspondentes.
+Reinspecionadas visualmente todas as 60 páginas alteradas, em dez painéis, além do detalhe da página 377 e das figuras corrigidas no HTML. As demais 375 páginas são idênticas à edição anterior, pixel a pixel na renderização de conferência. Nas páginas alteradas, as diferenças de pixels estão restritas às áreas das ilustrações.
 
-Evidências: `apoio-espacos-idiomas-231/revisao231.json`, `preservacao231.json`, `conferencia-do-pdf.json`, `conferencia-html231.json` e `inspecao-visual231.json`. SHA-256 do PDF aprovado: `c974ec7506a261b18ea503d6eab2a9fd22e5cb3ec45bfc60d5ea12bd95ea7629`.
+Preservados: 5179 blocos fora das ilustrações internas, 1.079 destinos, 3.067 ligações, 100 marcadores, dez mini-sumários e as 100 fontes em Markdown. A conferência independente não encontrou texto ausente, sobreposição de blocos, glifos inválidos ou conteúdo fora das páginas. HTML verificado em 390 e 1.180 pixels: 150 verificações de figuras, carregamento, margens e separação das legendas.
 
-## Continuidade
+## Entrega e limites
 
-A publicação é verificada em registro separado. A rodada não inicia novas simulações e não muda os avisos de escopo dos estudos experimentais. A próxima frente continua sendo o retorno dos mestres sobre a leitura e o uso. A pesquisa de imagens traduzidas poderá ser retomada se houver arquivos adequados; ela não foi apresentada como concluída.
+PDF e HTML atualizados para a edição 232. As folhas de mesa e as regras permanecem iguais. As edições anteriores foram preservadas. Não houve nova simulação nem alteração dos números do jogo.
+
+Esta é uma revisão editorial e visual; o retorno de leitura e uso com mestres continua sendo útil. Os desenhos mantêm o idioma japonês da fonte já aprovada. Próxima frente: retorno dos leitores, sem iniciar automaticamente outro lote de regras.

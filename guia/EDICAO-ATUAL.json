@@ -1,10 +1,10 @@
 {
-  "edicao": 231,
+  "edicao": 232,
   "data": "2026-11-27",
   "titulo": "Ciclo Maldito — Guia do Mestre",
   "paginas": 435,
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "c974ec7506a261b18ea503d6eab2a9fd22e5cb3ec45bfc60d5ea12bd95ea7629",
+  "sha256": "7f7b413df50e79c14f09e51f65223cfb22cb0fac46105ca4234ba874ff8b1e31",
   "mini_sumarios": 10,
   "ilustracoes_narrativas": 60,
   "esquemas_adicionados": 8,
@@ -14,5 +14,6 @@
   "revisao": "REVISAO-DA-EDICAO.md",
   "pausas_adicionadas": 38,
   "idioma_imagens": "ja",
-  "paginacao_preservada": true
+  "paginacao_preservada": true,
+  "revisao_integral_paginas": 435
 }
