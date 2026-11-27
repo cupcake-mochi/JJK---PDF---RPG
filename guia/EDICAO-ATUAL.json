@@ -1,15 +1,18 @@
 {
-  "edicao": 230,
+  "edicao": 231,
   "data": "2026-11-27",
   "titulo": "Ciclo Maldito — Guia do Mestre",
   "paginas": 435,
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "a352835b1bcf2a9628621099d8f798911d26f8f36452b3bc531cd6e4988bcaa0",
+  "sha256": "c974ec7506a261b18ea503d6eab2a9fd22e5cb3ec45bfc60d5ea12bd95ea7629",
   "mini_sumarios": 10,
-  "ilustracoes_narrativas": 22,
+  "ilustracoes_narrativas": 60,
   "esquemas_adicionados": 8,
   "url": "https://ciclo-maldito.vercel.app/mestre",
   "html": "https://ciclo-maldito.vercel.app/mestre/leitura",
   "fontes": "cupcake-mochi/JJK---Project / guia-do-mestre",
-  "revisao": "REVISAO-DA-EDICAO.md"
+  "revisao": "REVISAO-DA-EDICAO.md",
+  "pausas_adicionadas": 38,
+  "idioma_imagens": "ja",
+  "paginacao_preservada": true
 }

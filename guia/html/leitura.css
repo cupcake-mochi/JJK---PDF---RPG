@@ -32,3 +32,9 @@ p.historico{border:1px solid #ded4d9;border-left:4px solid #9e2358;background:#f
 
 /* RITMO 230 */
 .editorial230{margin:30px auto;max-width:760px;break-inside:avoid}.editorial230>img{width:100%;height:auto}.editorial230 figcaption{font-size:.78em;color:#65545f;line-height:1.4;margin-top:10px}.exemplo{background:#f8f1f4;padding:10px 12px;border-left:3px solid #9e2358}
+
+
+
+
+/* PAUSAS 231 */
+.editorial231{margin:2rem auto;max-width:650px;break-inside:avoid}.janela-231{position:relative;overflow:hidden;width:100%}.janela-231 img{position:absolute;display:block;height:auto;margin:0}.editorial231 figcaption{font-size:.78rem;line-height:1.4;color:#65545f;margin-top:.6rem}
