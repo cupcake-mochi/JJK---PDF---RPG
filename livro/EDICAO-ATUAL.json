@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R70",
+  "revisao": "R71",
   "paginas": 423,
-  "revisado_em": "2026-11-28T17:46:39-03:00",
+  "revisado_em": "2026-11-28T17:56:03-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,15 +11,15 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "9955eebec4628c50106150febc53b0a69862181cb4d038db35ff9d284ff4ca43",
+    "sha256": "7e621685340c428f12752df5ca28bb0141db112dc10a450e32910821699a16cb",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Vinho e pêssego",
-    "sha256": "bb5d50c4d3a29a1e84e7baab2e868b7995b73ab1964b9fe0a6f4e29df67bf742",
+    "sha256": "89fef9710b1962ea2c85e7189dd4a9ec84f3f77039a883db99d0057ab59e4ac2",
     "url": "https://ciclo-maldito.vercel.app/noturno"
   },
-  "conteudo": "21 capítulos com consulta clicável. As 19 novas aberturas ilustradas conservam os fólios da R69.",
+  "conteudo": "Os 21 mini-sumários têm ilustrações ou esquemas de consulta. O Glossário e o Índice permitem buscar pela letra inicial.",
   "mini_sumarios": 21
 }
