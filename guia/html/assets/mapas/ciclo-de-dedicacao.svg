@@ -6,4 +6,4 @@
  <g font-size="17"><text x="35" y="110">+ saldo antigo ainda válido</text><text x="35" y="134">Uma conta por ficha.</text><text x="285" y="110">Anote gasto e origem.</text><text x="285" y="134">Expiram ao fechar o ciclo.</text><text x="535" y="110">vão ao próximo ciclo.</text><text x="535" y="134">Elas passam uma vez.</text></g>
  <text x="20" y="181" font-size="17">Horas reservadas continuam no registro do trabalho em conferência.</text>
  <text x="20" y="205" font-size="17">O trabalho já feito permanece no projeto; não volta a ser hora livre.</text></g>
- <g fill="#9e2358"><path d="M246 94h14v-6l9 12-9 12v-6h-14z"/><path d="M496 94h14v-6l9 12-9 12v-6h-14z"/></g></svg>
+ <g fill="#a02a5e"><path d="M246 94h14v-6l9 12-9 12v-6h-14z"/><path d="M496 94h14v-6l9 12-9 12v-6h-14z"/></g></svg>

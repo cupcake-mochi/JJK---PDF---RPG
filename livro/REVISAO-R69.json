@@ -10,6 +10,15 @@
   "verbetes_do_indice": 453,
   "sha256": {
     "claro": "54e7052ea471b1ecd0e37c327d60480e02dbec45e66051ac469ce2b5df675ad8",
-    "noturno": "cdc1688381e80d0b0c09b07f671ba590b2507ca62008de935e66061babc0eafa"
+    "noturno": "14107f0213aef32cd38f02019b6ee5286ae33af958640c7f413fd5f9a77c515d"
+  },
+  "revisao_visual": {
+    "paginas_por_tema": 423,
+    "tabelas": 303,
+    "diagramas": 2,
+    "paginas_ajustadas_no_noturno": [
+      24,
+      29
+    ]
   }
 }

@@ -428,7 +428,7 @@
 <use xlink:href="#glyph-3-1" x="262.6765" y="120"/>
 <use xlink:href="#glyph-3-8" x="267.4645" y="120"/>
 </g>
-<path fill="none" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(87.057495%, 83.135986%, 85.096741%)" stroke-opacity="1" stroke-miterlimit="10" d="M 119 113 L 333 113 " transform="matrix(1, 0, 0, -1, 0, 245)"/>
+<path fill="none" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter" stroke="#796574" stroke-opacity="1" stroke-miterlimit="10" d="M 119 113 L 333 113 " transform="matrix(1, 0, 0, -1, 0, 245)"/>
 <g fill="rgb(14.509583%, 9.01947%, 15.293884%)" fill-opacity="1">
 <use xlink:href="#glyph-4-0" x="14" y="214"/>
 <use xlink:href="#glyph-4-1" x="21.3625" y="214"/>

@@ -4,7 +4,7 @@
   "titulo": "Ciclo Maldito — Guia do Mestre",
   "paginas": 441,
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "36cdca6d225611dd8139dc6f15b0165b69ed0208180fcfebbb362bdf7a8ab759",
+  "sha256": "bf9520cb5f3c3ade80f5f8d40139d0074292abc6b567fc7fd9bd316fda8bc5c2",
   "mini_sumarios": 10,
   "ilustracoes_narrativas": 60,
   "esquemas_adicionados": 8,
@@ -19,8 +19,20 @@
   "paginas_reinspecionadas": 7,
   "noturno": {
     "pdf": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
-    "sha256": "9407bf33bd0863a57f2d7e69e3a6a099d40506d44aa68835a40e0fdfb7de81d4",
+    "sha256": "4143d906017ebf0deee7a97465396d020aca58f94a9a094ed526697c5a642e11",
     "paleta": "Vinho e pêssego",
     "url": "https://ciclo-maldito.vercel.app/mestre/noturno"
+  },
+  "revisao_visual": {
+    "paginas_por_tema": 441,
+    "tabelas": 298,
+    "mapas": 10,
+    "esquemas": 8,
+    "paginas_com_pautas_reforcadas": 259
+  },
+  "folhas": {
+    "pdf": "Ciclo-Maldito-Folhas-para-a-Mesa.pdf",
+    "sha256": "89d5876bad19607ab059b9abf38548ded7c7ddb97e717a397a80e0c09b2046ec",
+    "url": "https://ciclo-maldito.vercel.app/mestre/folhas"
   }
 }
