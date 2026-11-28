@@ -1,10 +1,10 @@
 {
-  "edicao": 241,
+  "edicao": 242,
   "data": "2026-11-28",
   "titulo": "Ciclo Maldito — Guia do Mestre",
   "paginas": 441,
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "c4f3f4420310de5e5f0e8289253e641046a41862dbcc94ae5c3c8323cdb8f72b",
+  "sha256": "36cdca6d225611dd8139dc6f15b0165b69ed0208180fcfebbb362bdf7a8ab759",
   "mini_sumarios": 10,
   "ilustracoes_narrativas": 60,
   "esquemas_adicionados": 8,
@@ -15,6 +15,6 @@
   "pausas_adicionadas": 38,
   "idioma_imagens": "ja",
   "paginacao_preservada": true,
-  "revisao_editorial": "A folha de inimigo leva diretamente às regras e aos exemplos. A revisão esclarece os nomes dos Caminhos e do ataque de oportunidade e simplifica a consulta de recarga.",
-  "paginas_reinspecionadas": 14
+  "revisao_editorial": "Duas perícias treinadas são o ponto de partida para criar inimigos. A página 57 explica quando escolher menos ou mais. Na página 201, cada treino do Vigia corresponde a uma atividade da criatura.",
+  "paginas_reinspecionadas": 7
 }
