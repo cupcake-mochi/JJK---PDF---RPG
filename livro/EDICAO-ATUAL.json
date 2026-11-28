@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R69",
+  "revisao": "R70",
   "paginas": 423,
-  "revisado_em": "2026-11-28T14:21:10-03:00",
+  "revisado_em": "2026-11-28T17:46:39-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,14 +11,15 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "54e7052ea471b1ecd0e37c327d60480e02dbec45e66051ac469ce2b5df675ad8",
+    "sha256": "9955eebec4628c50106150febc53b0a69862181cb4d038db35ff9d284ff4ca43",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Vinho e pêssego",
-    "sha256": "14107f0213aef32cd38f02019b6ee5286ae33af958640c7f413fd5f9a77c515d",
+    "sha256": "bb5d50c4d3a29a1e84e7baab2e868b7995b73ab1964b9fe0a6f4e29df67bf742",
     "url": "https://ciclo-maldito.vercel.app/noturno"
   },
-  "conteudo": "Mesmo texto, paginação e navegação nas duas versões."
+  "conteudo": "21 capítulos com consulta clicável. As 19 novas aberturas ilustradas conservam os fólios da R69.",
+  "mini_sumarios": 21
 }

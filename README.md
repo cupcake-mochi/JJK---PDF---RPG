@@ -2,7 +2,7 @@
 
 Material de mesa de um sistema de RPG de Jujutsu Kaisen, para um server de guilda com **5 a 7 mestres ativos** e **personagem persistente entre mesas**. Material de fã, gratuito, sem fins comerciais.
 
-**Livro atual: Ciclo Maldito R69**, em **21 capítulos e 423 páginas**, com versões clara e noturna vinho e pêssego. A revisão de primeira leitura esclarece a criação da ficha, a progressão e a montagem de invocações. As peças de apoio conservam a integração da R53.
+**Livro atual: Ciclo Maldito R70**, em **21 capítulos e 423 páginas**, com versões clara e noturna vinho e pêssego. Todos os capítulos têm consulta clicável. A edição acrescenta 19 aberturas ilustradas às duas consultas da R69. As peças de apoio conservam a integração da R53.
 
 - [Ler a versão clara](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf).
 - [Ler a versão noturna](https://ciclo-maldito.vercel.app/noturno).
