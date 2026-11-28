@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R68",
-  "paginas": 422,
-  "revisado_em": "2026-11-14T14:45:07.899069-03:00",
+  "revisao": "R69",
+  "paginas": 423,
+  "revisado_em": "2026-11-28T11:51:53-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,13 +11,13 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "748a0601df029fe9f64c0690be45db87972d2f08a7ec0deaef1cd88c4b139144",
+    "sha256": "54e7052ea471b1ecd0e37c327d60480e02dbec45e66051ac469ce2b5df675ad8",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Vinho e pêssego",
-    "sha256": "5088300c7f01bf7beb2fa7bfba6cacd9e850f13694c7b778570cac97bf3720e5",
+    "sha256": "cdc1688381e80d0b0c09b07f671ba590b2507ca62008de935e66061babc0eafa",
     "url": "https://ciclo-maldito.vercel.app/noturno"
   },
   "conteudo": "Mesmo texto, paginação e navegação nas duas versões."

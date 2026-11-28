@@ -1,0 +1,15 @@
+{
+  "revisao": "R69",
+  "base": "R68",
+  "resultado": "aprovado",
+  "paginas": 423,
+  "capitulos": 21,
+  "trocas": 69,
+  "descricao": "Revisão de primeira leitura dos 21 capítulos. A edição esclarece o preenchimento da ficha, a progressão, o uso de armas sem treino e a montagem de invocações. A habilidade Trajetória Perfeita cabe inteira na página 191.",
+  "verificacoes_da_composicao": 65,
+  "verbetes_do_indice": 453,
+  "sha256": {
+    "claro": "54e7052ea471b1ecd0e37c327d60480e02dbec45e66051ac469ce2b5df675ad8",
+    "noturno": "cdc1688381e80d0b0c09b07f671ba590b2507ca62008de935e66061babc0eafa"
+  }
+}
