@@ -1,37 +1,29 @@
-GUIA DO MESTRE — EDIÇÃO 236
-27/11/2026. Oito ajustes da auditoria 235 aplicados, com revisão adicional de ambiguidades.
+GUIA DO MESTRE — EDIÇÃO 239 — 28/11/2026
 
-ENTENDIMENTO E REPLICAÇÃO
-O procedimento básico de combate agora remete à exceção específica, sem interromper a sequência de iniciativa e acompanhamento. Foram repetidos os percursos de Reação cancelada, criação de inimigo, recarga, comando remoto, horas de trabalho, Overtime e limites de entidades. As contas conferidas permanecem coerentes. A tabela de níveis 1–30 e as demais tabelas das fontes alteradas foram preservadas.
+Esta edição responde à leitura feita pelos amigos do autor. A revisão examinou integralmente os 100 documentos anteriores: capítulos, consultas, formulários e estudos, com 198.534 palavras e 4.845 blocos de títulos, parágrafos, listas e tabelas. As alterações atingem 89 documentos existentes; 11 foram preservados. A nova consulta105 reúne a construção completa do Vigia da oficina e a referência física usada para definir o dano.
 
-CLAREZA E PALAVRAS COM MAIS DE UMA INTERPRETAÇÃO
-“Uma especial” passou a “capacidade especial do intermediário”. Ações, custos e condições de percepção substituem a referência vaga a “suas permissões”. “Corpos”, ao contar inimigos, passou a indicar criaturas; o termo foi mantido onde designa a categoria de entidades. Janela de socorro recebe uma explicação na primeira ocorrência. A passagem sobre Encarnado identifica as pessoas que conheciam o antigo dono do corpo.
-Overtime distingue alteração dos PE máximos de gasto por hora. A operação arredondada é a diferença recebida entre os máximos, conforme a folha já publicada; não foi inventada regra nova para os máximos. O exemplo de entidades distingue cinco corpos mantidos de dois ativos e não usa “espaço” como sinônimo de limite, evitando confusão com vaga de feitiço. Nas comparações, as médias dizem se consideram acerto sem crítico ou tentativas com erros e críticos.
+CRIAÇÃO DE INIMIGOS
+O capítulo6 apresenta pontos disponíveis, limites e escolhas de progressão antes do exemplo preenchido. A vida tem uma fórmula única, consultável por nível e Constituição. Defesa e testes mostram seus componentes, sem impor Traje1 ou uma combinação fixa de atributos. As opções que dependem do Livro de Regras indicam onde encontrá-las. A distribuição completa, as contas do Vigia e a calibração do dano ficam na consulta105.
+As perguntas sobre objetivo, posição e grupo ficam na preparação do encontro. Agarrar não depende mais dos sinos ou da história do Carregador para ser explicado. Limites de uso, preparação e condições recebem nomes distintos. Habilidades com efeito dependente de PE investidos exigem uma versão definida na ficha antes de adaptar a cobrança para o inimigo.
+Os estudos anteriores conservam seus resultados e valores, mas deixam de oferecer escolhas antigas de vida como instrução atual. A base permanece experimental; nível não determina sozinho a dificuldade de um encontro. A quantidade de treinos de perícia não recebeu um orçamento inventado: a redação informa que é uma escolha da ficha nesta base.
 
-REDUNDÂNCIA E NATURALIDADE
-Os parágrafos consecutivos de Recarga foram reunidos, preservando início disponível, d6 no começo do turno, faces 5–6 e possibilidade de usos consecutivos. As ressalvas abstratas anteriores às ideias de aventuras foram reduzidas. No capítulo 6, as contas detalhadas de comparação ficam numa consulta identificada como aprofundamento da base atual; fórmulas e origem de vida e dano continuam no capítulo. Os resumos úteis à mesa foram mantidos.
+REVISÃO DO RESTANTE DO LIVRO
+Foram esclarecidos sujeitos, custos, prazos, uso de recursos e consequências de efeitos; exemplos locais foram identificados como exemplos. Notas do processo editorial e repetições que não ajudavam a tomar decisões foram retiradas ou resumidas. As condições necessárias para executar as regras foram preservadas e conferidas por outra leitura. As remissões e os formulários também foram revisados.
 
-OS OITO AJUSTES
-1. Combate: instrução geral e remissão para a exceção; seção na página 39.
-2. Nilo: capacidade, alcance, comando e percepção com sujeitos explícitos, no capítulo 7.
-3. Overtime: arredondamento e remissão direta à folha; página 94.
-4. Comparações: texto prático no capítulo 6 e aprofundamento na página 210, sem misturar essa base com as fichas históricas do estudo.
-5. Entidades: exemplo dos limites, na seção da página 96.
-6. Campanha fechada: atalho na entrada da seção de tempo, página 81.
-7. Recarga: explicação unificada e decisões de uso preservadas.
-8. Ideias e inimigos: orientações concretas em vez de ressalvas genéricas e usos ambíguos de “corpos”.
+TESTES DE ENTENDIMENTO E EXECUÇÃO
+Dois auxiliares autorizados dividiram a leitura de consultas e casos e conferiram as propostas um do outro. Os capítulos e a nova organização receberam conferência independente. Foram executados percursos documentais de criação com dois inimigos de atributos diferentes, alteração de Constituição e proteção, manobras, oportunidades e habilidades limitadas. A adaptação de Projetar Energia foi retestada depois do ajuste.
+Também foram conferidos oficina, Liberação irregular, criação e manutenção de entidade e passagem de missão entre mestres. As consultas necessárias foram registradas; as falhas encontradas foram corrigidas antes da entrega. São testes documentais com resultados escolhidos, não sessões com mestres reais nem uma nova avaliação de equilíbrio.
 
-LEITURA E DIVISÃO DAS PÁGINAS
-PDF final de 438 páginas. Sumário geral e dez mini-sumários foram atualizados e seus destinos conferidos. Foram inspecionadas visualmente 82 páginas modificadas ou vizinhas; 387 páginas corresponderam à composição anterior por texto e geometria, desconsiderando números de remissão e rodapé. Isso não é uma afirmação de identidade de pixels.
-As tabelas dos capítulos permanecem inteiras. As tabelas longas do apêndice C conservam sua divisão prevista. Foram conferidos títulos, imagens e legendas nas páginas afetadas. A verificação automática registrou zero sobreposições de blocos, zero texto fora da página e nenhuma ausência de texto pendente. As diferenças de extração, se tratadas, estão documentadas nas evidências, sem omissão silenciosa.
-Os percursos HTML foram verificados em larguras de 390 e 1.180 pixels. A conferência das ilustrações passou nos dois tamanhos; a revisão visual dos trechos alterados está registrada separadamente.
+LEITURA E PÁGINAS
+PDF com 441 páginas. Sumário geral, dez mini-sumários e seus destinos foram atualizados. As38 pausas ilustradas foram mantidas e reposicionadas onde necessário. A revisão visual cobre 353 páginas alteradas ou vizinhas: os59 painéis da primeira prova foram abertos, e 20 páginas foram ampliadas na prova final, incluindo todas as nove que mudaram entre as provas. Nas demais, a inspeção foi aproveitada mediante correspondência por texto e geometria. Separadamente, 225 páginas corresponderam à composição236, desconsiderando números de página. A correspondência não significa identidade de pixels nem que todas as imagens finais foram abertas individualmente.
+A conferência automática não encontrou texto ausente pendente, blocos sobrepostos, texto fora da página ou destinos inválidos. As tabelas dos capítulos e dos casos permanecem inteiras; a divisão das tabelas longas do apêndiceC foi examinada. O HTML foi verificado em1180 e390 pixels; a linha que ultrapassava a largura do celular foi corrigida sem mudar seus valores.
 
-ESCOPO E LIMITES
-Nove fontes alteradas, incluindo a consulta que recebeu as comparações; 91 fontes Markdown preservadas. A revisão é editorial, aritmética e visual. Não houve leitor independente, mudança de mecânica ou nova simulação de equilíbrio. A base de inimigos continua experimental. O roteiro para teste com mestres reais permanece no pacote.
+PRÓXIMO TESTE COM LEITORES
+Pedir aos amigos que criem um inimigo sem copiar o Vigia, expliquem de onde vieram os números e localizem os limites de uma habilidade. Registrar a passagem exata em que hesitarem. A revisão interna reduz os problemas encontrados, mas não substitui essa nova leitura nem garante ausência absoluta de ambiguidades.
 
 ENTREGA
-PDF: 08 - Diagramacao do Guia/output/pdf/Ciclo-Maldito-Guia-do-Mestre-Pre-1.0-R68-236.pdf
+PDF: 08 - Diagramacao do Guia/output/pdf/Ciclo-Maldito-Guia-do-Mestre-Pre-1.0-R68-239.pdf
 HTML: 07 - Edicao de Leitura/edicao-integrada-136/index.html
-SHA256 do PDF: cda5658141114f3cc6e34ec899a4ae66472ae4aae9adfc7705145e29c19098f7
-Evidências, fontes anteriores e rotina de reprodução: apoio-leitura-clara-236.
-Publicação e verificação do endereço público serão registradas separadamente.
+SHA256: 364fc52890eaeaa998205a3f1e4dc1ec925c35df6ad2f61157c44ebd32d78000
+Diagnóstico237, plano238 e evidências em apoio-revisao-contextual-237 e apoio-aplicacao-contextual-239.
+Publicação conferida em registro separado.
