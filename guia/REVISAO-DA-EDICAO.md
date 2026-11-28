@@ -1,40 +1,31 @@
-# Registro 233 — clareza e exemplo de criação
+# Registro 234 — consultas revisadas após teste de leitura
 
-27/11/2026. Guia do Mestre, edição 233, 437 páginas.
+27/11/2026. Guia do Mestre, edição 234, 437 páginas.
 
-## Resultado para o leitor
+## Correções
 
-O capítulo 6 agora reúne um inimigo feito pela base atual: o **Vigia da oficina**, a partir da página 62. Conceito, escolhas, contas, ficha pronta e conferência pertencem ao mesmo exemplo. Vida 51, Integridade 25, ataque +5, CD 13, Defesa 13 e golpe 2d8 + 4 vêm do perfil físico de nível 6. O texto identifica equipamento, treinos, ações, alcance, crítico, comportamento, retirada e derrota.
+1. A chamada da planta na abertura da primeira missão agora aponta diretamente à imagem na página 8, também no HTML.
+2. A indicação de criação de inimigos na página 108 destaca a base atual, página 55, e o exemplo completo do Vigia, página 62. Os estudos antigos permanecem identificados como consulta de fichas e condições anteriores.
+3. A página 182 responde no próprio trecho: quem arrasta pode provocar oportunidade; a criatura arrastada não provoca por esse movimento imposto. A remissão ao Carregador, página 233, permite aprofundar. Alcance, percepção, Reação e regras específicas continuam aplicáveis.
 
-A primeira missão e a folha de encontro apontam diretamente para esse exemplo quando a intenção é criar outra criatura. O Amontoado continua sendo uma ficha pronta da missão, com seus valores anteriores. Nenhum valor das fichas antigas foi alterado para forçar concordância com a base nova.
+## Repetição dos percursos
 
-## Referências seguidas em cada alteração
+Primeira missão: objetivo, pistas, comportamento, alternativas e encerramento continuam completos; a referência abre o mapa correto.
 
-| Alteração | Referência editorial | Aplicação e conferência |
-|---|---|---|
-| Exemplo completo do Vigia | [Pathfinder GM Core — Building Creatures](https://2e.aonprd.com/Rules.aspx?ID=2874) | Conceito, estatísticas, capacidades e revisão do conjunto; cada valor importante chega à ficha final. |
-| Objetivo, negociação, retirada e exemplos de resolução | [D&D — preparação com o DMG 2024](https://www.dndbeyond.com/posts/1851-lets-prepare-an-adventure-using-the-2024-dungeon) | Escolhas concretas produzem material utilizável. O encontro permite agir e terminar por caminhos diferentes. |
-| Orientação principal mais direta | [Fate Condensed — Being the Game Master](https://fate-srd.com/fate-condensed/being-game-master) | O capítulo diz qual referência usar; o histórico numérico foi concentrado no estudo de consulta. |
-| Indicações na primeira missão e na folha | GM Core e demonstração do DMG | Distinguir conduzir uma ficha pronta de construir uma nova, com acesso direto ao exemplo correspondente. |
+Criação: repetida a conferência do inimigo de teste de nível 8, atributos 4/3/2/1/1, 59 PV, 29 de Integridade, Defesa 14 e ataque +5. A base, o exemplo do Vigia e seus números foram preservados. O acesso alternativo agora destaca as mesmas referências atuais.
 
-As referências orientam apresentação e revisão. Não foram importados números, tabelas, regras ou trechos dos outros sistemas. O histórico removido do capítulo permanece registrado em `alteracoes233.json` e foi resumido no estudo anterior. Os resultados desse estudo não foram recalculados.
+Consulta durante a cena: oportunidade simples e socorro continuam resolvíveis. No arrasto, a resposta básica está na seção de retirada, sem exigir uma busca pelo caso do Carregador. Com máximo 23, Classe 1, uma Sequela e primeiro Insistir, são 8 de tratamento e janela 2; 5 de cura não encerram a queda, e uma volta seguida de dano positivo à vida esgota a janela. Cura comum posterior não reabre participação na cena.
 
-## Conferência das etapas
+Os links foram acionados no HTML em larguras de 390 e 1.180 pixels. A conferência do PDF verificou os destinos reais e a correspondência entre a página indicada e o mapa.
 
-Conferidos seis percursos: conceito até ficha; acerto e dano; manobra substituindo o golpe; alcance insuficiente; perda de equipamento; retirada e derrota. A remoção de Traje 1 reduz Defesa para 12 e Bloquear para 2d10 + 1, mantendo 51 PV. Os quatro documentos alterados têm o mesmo conteúdo no Markdown e no HTML. As dez tabelas preexistentes do capítulo 6 e as outras 96 fontes foram preservadas.
+## Conferência editorial e visual
 
-## Revisão visual e navegação
+Três fontes alteradas; 97 fontes Markdown preservadas. Conteúdo das fontes e do HTML correspondente conferido; tabelas anteriores preservadas.
 
-Reinspecionadas 47 páginas na composição final, incluindo páginas modificadas e vizinhas. 416 páginas correspondem à composição anterior após desconsiderar a atualização das remissões e do número da página; esse critério é estrutural e textual, não uma afirmação de identidade de pixels.
+Reinspecionadas visualmente 10 páginas modificadas ou vizinhas. A comparação registrou 434 páginas correspondentes à composição anterior por estrutura e texto, desconsiderando remissões e números de página; não se afirma identidade de pixels. Conferidos sumário geral, dez mini-sumários, mapas e ilustrações. A conferência independente do PDF registrou zero sobreposições, zero conteúdo fora da página e zero texto ausente, com 3081 ligações e 100 marcadores.
 
-Preservadas 60 inserções narrativas, oito esquemas, dez mapas, a capa e dez mini-sumários. As 38 pausas editoriais foram relocalizadas pela passagem de texto, sem usar cegamente os números de página antigos. As legendas centralizadas e a escala reduzida da nota manuscrita foram mantidas.
+As referências editoriais da revisão anterior foram mantidas: sequência de criação do [GM Core](https://2e.aonprd.com/Rules.aspx?ID=2874), aplicação concreta da [demonstração do DMG 2024](https://www.dndbeyond.com/posts/1851-lets-prepare-an-adventure-using-the-2024-dungeon) e orientação direta de [Fate Condensed](https://fate-srd.com/fate-condensed/being-game-master). Nesta revisão, isso se traduz em acesso ao exemplo atual, resposta junto da dúvida e remissão precisa. Não foram importadas mecânicas desses sistemas.
 
-A conferência independente encontrou zero sobreposições, zero texto ausente e zero texto fora da página. 3075 ligações e 100 marcadores conferidos. Sumário geral e mini-sumários atualizados. As tabelas de números, de cálculo do Vigia e do Amontoado permanecem inteiras. A tabela longa do glossário mantém cabeçalho na continuação.
+## Limites
 
-HTML conferido em 390 e 1.180 pixels, inclusive tabela, ficha e sequência do novo exemplo. As folhas de mesa foram extraídas novamente para acompanhar as remissões da edição atual.
-
-## Teste independente com mestres
-
-Preparado o roteiro `apoio-clareza-exemplo-233/teste-com-mestres.txt`, também incluído no pacote local. Ele pede a dois leitores que preparem uma missão, reconstruam a ficha, resolvam ações e diferenciem os exemplos antigos da base atual, registrando dúvidas e páginas consultadas.
-
-**Esse teste com pessoas ainda não foi realizado.** A conferência acima é editorial, aritmética e visual. A base de inimigos continua experimental e esta alteração não equivale a observar seu equilíbrio em mesa. Nenhuma nova simulação foi iniciada.
+Esta é uma repetição editorial e aritmética dos percursos, não um teste cego com leitores independentes. O teste com dois mestres reais ainda não foi realizado; seu roteiro está no pacote. A base numérica continua experimental. Nenhuma nova simulação de equilíbrio foi iniciada.
