@@ -17,6 +17,11 @@
       "permanent": false
     },
     {
+      "source": "/mestre/noturno",
+      "destination": "/guia/Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
+      "permanent": false
+    },
+    {
       "source": "/guia",
       "destination": "/guia/Ciclo-Maldito-Guia-do-Mestre.pdf",
       "permanent": false

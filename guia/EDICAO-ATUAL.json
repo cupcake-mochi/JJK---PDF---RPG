@@ -16,5 +16,11 @@
   "idioma_imagens": "ja",
   "paginacao_preservada": true,
   "revisao_editorial": "Duas perícias treinadas são o ponto de partida para criar inimigos. A página 57 explica quando escolher menos ou mais. Na página 201, cada treino do Vigia corresponde a uma atividade da criatura.",
-  "paginas_reinspecionadas": 7
+  "paginas_reinspecionadas": 7,
+  "noturno": {
+    "pdf": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
+    "sha256": "9407bf33bd0863a57f2d7e69e3a6a099d40506d44aa68835a40e0fdfb7de81d4",
+    "paleta": "Vinho e pêssego",
+    "url": "https://ciclo-maldito.vercel.app/mestre/noturno"
+  }
 }

@@ -13,7 +13,8 @@ Os dois arquivos são publicados pela Vercel a partir da branch `main` deste rep
 
 Edição 242, com 441 páginas, dez mini-sumários, 60 inserções narrativas e oito esquemas.
 
-- [Ler o Guia do Mestre](https://ciclo-maldito.vercel.app/mestre).
+- [Guia do Mestre em PDF, versão clara](https://ciclo-maldito.vercel.app/mestre).
+- [Guia do Mestre em PDF, versão noturna](https://ciclo-maldito.vercel.app/mestre/noturno).
 - [Ler o Guia em HTML](https://ciclo-maldito.vercel.app/mestre/leitura).
 - [Folhas para a mesa](https://ciclo-maldito.vercel.app/mestre/folhas).
 
