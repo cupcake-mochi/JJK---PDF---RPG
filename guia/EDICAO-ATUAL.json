@@ -1,10 +1,10 @@
 {
-  "edicao": 239,
+  "edicao": 241,
   "data": "2026-11-28",
   "titulo": "Ciclo Maldito — Guia do Mestre",
   "paginas": 441,
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "364fc52890eaeaa998205a3f1e4dc1ec925c35df6ad2f61157c44ebd32d78000",
+  "sha256": "c4f3f4420310de5e5f0e8289253e641046a41862dbcc94ae5c3c8323cdb8f72b",
   "mini_sumarios": 10,
   "ilustracoes_narrativas": 60,
   "esquemas_adicionados": 8,
@@ -14,7 +14,7 @@
   "revisao": "REVISAO-DA-EDICAO.md",
   "pausas_adicionadas": 38,
   "idioma_imagens": "ja",
-  "paginacao_preservada": false,
-  "revisao_editorial": "Revisão integral de contexto a partir dos relatos dos leitores; criação de inimigos reorganizada, exemplos e estudos distinguidos, percursos e páginas conferidos.",
-  "paginas_reinspecionadas": 353
+  "paginacao_preservada": true,
+  "revisao_editorial": "A folha de inimigo leva diretamente às regras e aos exemplos. A revisão esclarece os nomes dos Caminhos e do ataque de oportunidade e simplifica a consulta de recarga.",
+  "paginas_reinspecionadas": 14
 }

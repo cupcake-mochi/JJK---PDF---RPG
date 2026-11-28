@@ -1,29 +1,18 @@
-GUIA DO MESTRE — EDIÇÃO 239 — 28/11/2026
+Guia do Mestre · Edição 241 · 28 de novembro de 2026
 
-Esta edição responde à leitura feita pelos amigos do autor. A revisão examinou integralmente os 100 documentos anteriores: capítulos, consultas, formulários e estudos, com 198.534 palavras e 4.845 blocos de títulos, parágrafos, listas e tabelas. As alterações atingem 89 documentos existentes; 11 foram preservados. A nova consulta105 reúne a construção completa do Vigia da oficina e a referência física usada para definir o dano.
+O mestre que começa pela Ficha de inimigo e encontro, na página 140, encontra primeiro as instruções para escolher os números de uma criatura própria, na página 54. Para conferir um exemplo completo de criação, pode abrir o Vigia da oficina, na página 201. Toru e Sayo, na página 303, mostram como preencher os seis blocos do encontro. Essas fichas têm valores próprios. Todas as três ligações abrem o destino indicado no HTML e no PDF.
 
-CRIAÇÃO DE INIMIGOS
-O capítulo6 apresenta pontos disponíveis, limites e escolhas de progressão antes do exemplo preenchido. A vida tem uma fórmula única, consultável por nível e Constituição. Defesa e testes mostram seus componentes, sem impor Traje1 ou uma combinação fixa de atributos. As opções que dependem do Livro de Regras indicam onde encontrá-las. A distribuição completa, as contas do Vigia e a calibração do dano ficam na consulta105.
-As perguntas sobre objetivo, posição e grupo ficam na preparação do encontro. Agarrar não depende mais dos sinos ou da história do Carregador para ser explicado. Limites de uso, preparação e condições recebem nomes distintos. Habilidades com efeito dependente de PE investidos exigem uma versão definida na ficha antes de adaptar a cobrança para o inimigo.
-Os estudos anteriores conservam seus resultados e valores, mas deixam de oferecer escolhas antigas de vida como instrução atual. A base permanece experimental; nível não determina sozinho a dificuldade de um encontro. A quantidade de treinos de perícia não recebeu um orçamento inventado: a redação informa que é uma escolha da ficha nesta base.
+Comparação com a leitura dos mestres
 
-REVISÃO DO RESTANTE DO LIVRO
-Foram esclarecidos sujeitos, custos, prazos, uso de recursos e consequências de efeitos; exemplos locais foram identificados como exemplos. Notas do processo editorial e repetições que não ajudavam a tomar decisões foram retiradas ou resumidas. As condições necessárias para executar as regras foram preservadas e conferidas por outra leitura. As remissões e os formulários também foram revisados.
+• Regra e exemplo. O procedimento geral apresenta as escolhas de atributos, progressão, vida e treinos. O mestre pode segui-lo a partir da folha sem abrir um inimigo pronto. A distribuição que deu origem à tabela de dano fica na consulta do Vigia.
+• Criação e encontro. A folha indica o bloco 2 para registrar a criatura. A seção 6.5 trata do grupo e do lugar do encontro depois da criação.
+• Detalhes sem contexto. O mestre consegue resolver Agarrar com os requisitos da própria manobra. Os sinos e a conduta do Carregador aparecem no caso daquela criatura.
+• Termos com dois sentidos. A página 57 identifica Guia e Vanguarda como Caminhos. Nas páginas 58 e 202, o golpe recebe o nome usado na regra de ataque de oportunidade. A expressão “limite de uso” continua identificando quantas vezes uma habilidade pode ser usada ou quando volta a ficar disponível.
+• Repetição e frases de efeito. A página 195 conserva a tabela e a orientação sobre quando agir. O parágrafo que repetia a explicação de recarga foi retirado. A página 194 informa que a habilidade começa disponível e que, após o uso, a criatura rola um d6 no começo de cada turno. Com 5 ou 6, ela recupera o uso. O mestre consegue resolver tanto o retorno imediato como vários turnos de espera. A antiga frase sobre o peso do Remendo continua ausente.
+• Comentários sobre a redação. A instrução da página 140 diz como usar Toru e Sayo e evita que o mestre some a tabela de criação aos valores das fichas. Ela dispensa conhecer o histórico das edições.
 
-TESTES DE ENTENDIMENTO E EXECUÇÃO
-Dois auxiliares autorizados dividiram a leitura de consultas e casos e conferiram as propostas um do outro. Os capítulos e a nova organização receberam conferência independente. Foram executados percursos documentais de criação com dois inimigos de atributos diferentes, alteração de Constituição e proteção, manobras, oportunidades e habilidades limitadas. A adaptação de Projetar Energia foi retestada depois do ajuste.
-Também foram conferidos oficina, Liberação irregular, criação e manutenção de entidade e passagem de missão entre mestres. As consultas necessárias foram registradas; as falhas encontradas foram corrigidas antes da entrega. São testes documentais com resultados escolhidos, não sessões com mestres reais nem uma nova avaliação de equilíbrio.
+Conferência do livro entregue
 
-LEITURA E PÁGINAS
-PDF com 441 páginas. Sumário geral, dez mini-sumários e seus destinos foram atualizados. As38 pausas ilustradas foram mantidas e reposicionadas onde necessário. A revisão visual cobre 353 páginas alteradas ou vizinhas: os59 painéis da primeira prova foram abertos, e 20 páginas foram ampliadas na prova final, incluindo todas as nove que mudaram entre as provas. Nas demais, a inspeção foi aproveitada mediante correspondência por texto e geometria. Separadamente, 225 páginas corresponderam à composição236, desconsiderando números de página. A correspondência não significa identidade de pixels nem que todas as imagens finais foram abertas individualmente.
-A conferência automática não encontrou texto ausente pendente, blocos sobrepostos, texto fora da página ou destinos inválidos. As tabelas dos capítulos e dos casos permanecem inteiras; a divisão das tabelas longas do apêndiceC foi examinada. O HTML foi verificado em1180 e390 pixels; a linha que ultrapassava a largura do celular foi corrigida sem mudar seus valores.
+O PDF tem 441 páginas. Seis mudaram na comparação de texto e composição com a edição 239. Foram abertas as páginas 56 a 59, 139 a 141, 194 a 197 e 201 a 203, incluindo todas as alteradas e suas vizinhas. As tabelas de vida, defesa, dano e limites de uso permanecem inteiras. A comparação automática dos 100 documentos de conteúdo com o PDF terminou sem diferenças de extração pendentes. A conferência das 3.012 ligações do PDF, das entradas do sumário geral, dos dez mini-sumários e das margens não apontou falhas.
 
-PRÓXIMO TESTE COM LEITORES
-Pedir aos amigos que criem um inimigo sem copiar o Vigia, expliquem de onde vieram os números e localizem os limites de uma habilidade. Registrar a passagem exata em que hesitarem. A revisão interna reduz os problemas encontrados, mas não substitui essa nova leitura nem garante ausência absoluta de ambiguidades.
-
-ENTREGA
-PDF: 08 - Diagramacao do Guia/output/pdf/Ciclo-Maldito-Guia-do-Mestre-Pre-1.0-R68-239.pdf
-HTML: 07 - Edicao de Leitura/edicao-integrada-136/index.html
-SHA256: 364fc52890eaeaa998205a3f1e4dc1ec925c35df6ad2f61157c44ebd32d78000
-Diagnóstico237, plano238 e evidências em apoio-revisao-contextual-237 e apoio-aplicacao-contextual-239.
-Publicação conferida em registro separado.
+A leitura prática desta revisão cobriu as passagens editadas e o caminho de consulta indicado pelos leitores. O teste anterior de criação independente e os resultados dos dez capítulos estão no registro 240. A experiência de primeira leitura pelos próprios mestres ainda depende do retorno deles.
