@@ -11,7 +11,7 @@ Os dois arquivos são publicados pela Vercel a partir da branch `main` deste rep
 
 ## Guia do Mestre
 
-Edição 234, com 437 páginas, dez mini-sumários, 60 inserções narrativas e oito esquemas.
+Edição 236, com 438 páginas, dez mini-sumários, 60 inserções narrativas e oito esquemas.
 
 - [Ler o Guia do Mestre](https://ciclo-maldito.vercel.app/mestre).
 - [Ler o Guia em HTML](https://ciclo-maldito.vercel.app/mestre/leitura).

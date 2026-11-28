@@ -1,31 +1,37 @@
-# Registro 234 — consultas revisadas após teste de leitura
+GUIA DO MESTRE — EDIÇÃO 236
+27/11/2026. Oito ajustes da auditoria 235 aplicados, com revisão adicional de ambiguidades.
 
-27/11/2026. Guia do Mestre, edição 234, 437 páginas.
+ENTENDIMENTO E REPLICAÇÃO
+O procedimento básico de combate agora remete à exceção específica, sem interromper a sequência de iniciativa e acompanhamento. Foram repetidos os percursos de Reação cancelada, criação de inimigo, recarga, comando remoto, horas de trabalho, Overtime e limites de entidades. As contas conferidas permanecem coerentes. A tabela de níveis 1–30 e as demais tabelas das fontes alteradas foram preservadas.
 
-## Correções
+CLAREZA E PALAVRAS COM MAIS DE UMA INTERPRETAÇÃO
+“Uma especial” passou a “capacidade especial do intermediário”. Ações, custos e condições de percepção substituem a referência vaga a “suas permissões”. “Corpos”, ao contar inimigos, passou a indicar criaturas; o termo foi mantido onde designa a categoria de entidades. Janela de socorro recebe uma explicação na primeira ocorrência. A passagem sobre Encarnado identifica as pessoas que conheciam o antigo dono do corpo.
+Overtime distingue alteração dos PE máximos de gasto por hora. A operação arredondada é a diferença recebida entre os máximos, conforme a folha já publicada; não foi inventada regra nova para os máximos. O exemplo de entidades distingue cinco corpos mantidos de dois ativos e não usa “espaço” como sinônimo de limite, evitando confusão com vaga de feitiço. Nas comparações, as médias dizem se consideram acerto sem crítico ou tentativas com erros e críticos.
 
-1. A chamada da planta na abertura da primeira missão agora aponta diretamente à imagem na página 8, também no HTML.
-2. A indicação de criação de inimigos na página 108 destaca a base atual, página 55, e o exemplo completo do Vigia, página 62. Os estudos antigos permanecem identificados como consulta de fichas e condições anteriores.
-3. A página 182 responde no próprio trecho: quem arrasta pode provocar oportunidade; a criatura arrastada não provoca por esse movimento imposto. A remissão ao Carregador, página 233, permite aprofundar. Alcance, percepção, Reação e regras específicas continuam aplicáveis.
+REDUNDÂNCIA E NATURALIDADE
+Os parágrafos consecutivos de Recarga foram reunidos, preservando início disponível, d6 no começo do turno, faces 5–6 e possibilidade de usos consecutivos. As ressalvas abstratas anteriores às ideias de aventuras foram reduzidas. No capítulo 6, as contas detalhadas de comparação ficam numa consulta identificada como aprofundamento da base atual; fórmulas e origem de vida e dano continuam no capítulo. Os resumos úteis à mesa foram mantidos.
 
-## Repetição dos percursos
+OS OITO AJUSTES
+1. Combate: instrução geral e remissão para a exceção; seção na página 39.
+2. Nilo: capacidade, alcance, comando e percepção com sujeitos explícitos, no capítulo 7.
+3. Overtime: arredondamento e remissão direta à folha; página 94.
+4. Comparações: texto prático no capítulo 6 e aprofundamento na página 210, sem misturar essa base com as fichas históricas do estudo.
+5. Entidades: exemplo dos limites, na seção da página 96.
+6. Campanha fechada: atalho na entrada da seção de tempo, página 81.
+7. Recarga: explicação unificada e decisões de uso preservadas.
+8. Ideias e inimigos: orientações concretas em vez de ressalvas genéricas e usos ambíguos de “corpos”.
 
-Primeira missão: objetivo, pistas, comportamento, alternativas e encerramento continuam completos; a referência abre o mapa correto.
+LEITURA E DIVISÃO DAS PÁGINAS
+PDF final de 438 páginas. Sumário geral e dez mini-sumários foram atualizados e seus destinos conferidos. Foram inspecionadas visualmente 82 páginas modificadas ou vizinhas; 387 páginas corresponderam à composição anterior por texto e geometria, desconsiderando números de remissão e rodapé. Isso não é uma afirmação de identidade de pixels.
+As tabelas dos capítulos permanecem inteiras. As tabelas longas do apêndice C conservam sua divisão prevista. Foram conferidos títulos, imagens e legendas nas páginas afetadas. A verificação automática registrou zero sobreposições de blocos, zero texto fora da página e nenhuma ausência de texto pendente. As diferenças de extração, se tratadas, estão documentadas nas evidências, sem omissão silenciosa.
+Os percursos HTML foram verificados em larguras de 390 e 1.180 pixels. A conferência das ilustrações passou nos dois tamanhos; a revisão visual dos trechos alterados está registrada separadamente.
 
-Criação: repetida a conferência do inimigo de teste de nível 8, atributos 4/3/2/1/1, 59 PV, 29 de Integridade, Defesa 14 e ataque +5. A base, o exemplo do Vigia e seus números foram preservados. O acesso alternativo agora destaca as mesmas referências atuais.
+ESCOPO E LIMITES
+Nove fontes alteradas, incluindo a consulta que recebeu as comparações; 91 fontes Markdown preservadas. A revisão é editorial, aritmética e visual. Não houve leitor independente, mudança de mecânica ou nova simulação de equilíbrio. A base de inimigos continua experimental. O roteiro para teste com mestres reais permanece no pacote.
 
-Consulta durante a cena: oportunidade simples e socorro continuam resolvíveis. No arrasto, a resposta básica está na seção de retirada, sem exigir uma busca pelo caso do Carregador. Com máximo 23, Classe 1, uma Sequela e primeiro Insistir, são 8 de tratamento e janela 2; 5 de cura não encerram a queda, e uma volta seguida de dano positivo à vida esgota a janela. Cura comum posterior não reabre participação na cena.
-
-Os links foram acionados no HTML em larguras de 390 e 1.180 pixels. A conferência do PDF verificou os destinos reais e a correspondência entre a página indicada e o mapa.
-
-## Conferência editorial e visual
-
-Três fontes alteradas; 97 fontes Markdown preservadas. Conteúdo das fontes e do HTML correspondente conferido; tabelas anteriores preservadas.
-
-Reinspecionadas visualmente 10 páginas modificadas ou vizinhas. A comparação registrou 434 páginas correspondentes à composição anterior por estrutura e texto, desconsiderando remissões e números de página; não se afirma identidade de pixels. Conferidos sumário geral, dez mini-sumários, mapas e ilustrações. A conferência independente do PDF registrou zero sobreposições, zero conteúdo fora da página e zero texto ausente, com 3081 ligações e 100 marcadores.
-
-As referências editoriais da revisão anterior foram mantidas: sequência de criação do [GM Core](https://2e.aonprd.com/Rules.aspx?ID=2874), aplicação concreta da [demonstração do DMG 2024](https://www.dndbeyond.com/posts/1851-lets-prepare-an-adventure-using-the-2024-dungeon) e orientação direta de [Fate Condensed](https://fate-srd.com/fate-condensed/being-game-master). Nesta revisão, isso se traduz em acesso ao exemplo atual, resposta junto da dúvida e remissão precisa. Não foram importadas mecânicas desses sistemas.
-
-## Limites
-
-Esta é uma repetição editorial e aritmética dos percursos, não um teste cego com leitores independentes. O teste com dois mestres reais ainda não foi realizado; seu roteiro está no pacote. A base numérica continua experimental. Nenhuma nova simulação de equilíbrio foi iniciada.
+ENTREGA
+PDF: 08 - Diagramacao do Guia/output/pdf/Ciclo-Maldito-Guia-do-Mestre-Pre-1.0-R68-236.pdf
+HTML: 07 - Edicao de Leitura/edicao-integrada-136/index.html
+SHA256 do PDF: cda5658141114f3cc6e34ec899a4ae66472ae4aae9adfc7705145e29c19098f7
+Evidências, fontes anteriores e rotina de reprodução: apoio-leitura-clara-236.
+Publicação e verificação do endereço público serão registradas separadamente.
