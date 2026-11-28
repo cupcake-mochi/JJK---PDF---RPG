@@ -1,33 +1,40 @@
-# Registro 232 — revisão visual integral
+# Registro 233 — clareza e exemplo de criação
 
-27/11/2026. Edição de 435 páginas. PDF: `08 - Diagramacao do Guia/output/pdf/Ciclo-Maldito-Guia-do-Mestre-Pre-1.0-R68-232.pdf`.
+27/11/2026. Guia do Mestre, edição 233, 437 páginas.
 
-## Espaços em branco
+## Resultado para o leitor
 
-As 435 páginas da edição 231 foram examinadas em 73 painéis, incluindo páginas sem figuras, aberturas, fichas e apêndices. Os espaços para escrita nas fichas e o respiro das dez aberturas são intencionais. Páginas de consulta conservam algumas áreas maiores para manter tabelas e blocos completos. Não foi acrescentada arte apenas para preencher essas áreas.
+O capítulo 6 agora reúne um inimigo feito pela base atual: o **Vigia da oficina**, a partir da página 62. Conceito, escolhas, contas, ficha pronta e conferência pertencem ao mesmo exemplo. Vida 51, Integridade 25, ataque +5, CD 13, Defesa 13 e golpe 2d8 + 4 vêm do perfil físico de nível 6. O texto identifica equipamento, treinos, ações, alcance, crítico, comportamento, retirada e derrota.
 
-Os intervalos de maior atenção foram 32–33, 111–112, 266–267, 379–380 e 429–431. A composição de consulta mantém blocos inteiros; não se constatou perda de texto. A tabela do glossário continua em 429–430, com cabeçalho repetido. Os espaços remanescentes não foram declarados defeitos nem eliminados por redução da fonte.
+A primeira missão e a folha de encontro apontam diretamente para esse exemplo quando a intenção é criar outra criatura. O Amontoado continua sendo uma ficha pronta da missão, com seus valores anteriores. Nenhum valor das fichas antigas foi alterado para forçar concordância com a base nova.
 
-## Posição de cada imagem
+## Referências seguidas em cada alteração
 
-Conferidas 60 inserções narrativas, oito esquemas, dez mapas e a capa. Nenhuma figura cobre regras, invade a coluna ao lado ou atravessa uma tabela. As dez aberturas e seus mini-sumários permanecem no livro.
+| Alteração | Referência editorial | Aplicação e conferência |
+|---|---|---|
+| Exemplo completo do Vigia | [Pathfinder GM Core — Building Creatures](https://2e.aonprd.com/Rules.aspx?ID=2874) | Conceito, estatísticas, capacidades e revisão do conjunto; cada valor importante chega à ficha final. |
+| Objetivo, negociação, retirada e exemplos de resolução | [D&D — preparação com o DMG 2024](https://www.dndbeyond.com/posts/1851-lets-prepare-an-adventure-using-the-2024-dungeon) | Escolhas concretas produzem material utilizável. O encontro permite agir e terminar por caminhos diferentes. |
+| Orientação principal mais direta | [Fate Condensed — Being the Game Master](https://fate-srd.com/fate-condensed/being-game-master) | O capítulo diz qual referência usar; o histórico numérico foi concentrado no estudo de consulta. |
+| Indicações na primeira missão e na folha | GM Core e demonstração do DMG | Distinguir conduzir uma ficha pronta de construir uma nova, com acesso direto ao exemplo correspondente. |
 
-Correções realizadas:
+As referências orientam apresentação e revisão. Não foram importados números, tabelas, regras ou trechos dos outros sistemas. O histórico removido do capítulo permanece registrado em `alteracoes233.json` e foi resumido no estudo anterior. Os resultados desse estudo não foram recalculados.
 
-- Legendas das 60 inserções narrativas centralizadas sob as imagens; a distância de oito pontos entre arte e legenda foi preservada.
-- Páginas 19 e 29: as legendas agora identificam a seção que vem a seguir. Isso evita associar a figura ao exemplo anterior, sem separar o título de sua explicação.
-- Página 377: nota manuscrita reduzida de 487,56 para 340 pontos de largura no PDF e limitada a 450 pixels no HTML. A fonte original foi preservada; a redução evita sua ampliação excessiva, sem prometer aumento de resolução.
+## Conferência das etapas
 
-O inventário individual está em `apoio-pente-fino-232/inventario-visual-final232.json`. O registro inicial e as decisões estão na mesma pasta.
+Conferidos seis percursos: conceito até ficha; acerto e dano; manobra substituindo o golpe; alcance insuficiente; perda de equipamento; retirada e derrota. A remoção de Traje 1 reduz Defesa para 12 e Bloquear para 2d10 + 1, mantendo 51 PV. Os quatro documentos alterados têm o mesmo conteúdo no Markdown e no HTML. As dez tabelas preexistentes do capítulo 6 e as outras 96 fontes foram preservadas.
 
-## Revisão após os ajustes
+## Revisão visual e navegação
 
-Reinspecionadas visualmente todas as 60 páginas alteradas, em dez painéis, além do detalhe da página 377 e das figuras corrigidas no HTML. As demais 375 páginas são idênticas à edição anterior, pixel a pixel na renderização de conferência. Nas páginas alteradas, as diferenças de pixels estão restritas às áreas das ilustrações.
+Reinspecionadas 47 páginas na composição final, incluindo páginas modificadas e vizinhas. 416 páginas correspondem à composição anterior após desconsiderar a atualização das remissões e do número da página; esse critério é estrutural e textual, não uma afirmação de identidade de pixels.
 
-Preservados: 5179 blocos fora das ilustrações internas, 1.079 destinos, 3.067 ligações, 100 marcadores, dez mini-sumários e as 100 fontes em Markdown. A conferência independente não encontrou texto ausente, sobreposição de blocos, glifos inválidos ou conteúdo fora das páginas. HTML verificado em 390 e 1.180 pixels: 150 verificações de figuras, carregamento, margens e separação das legendas.
+Preservadas 60 inserções narrativas, oito esquemas, dez mapas, a capa e dez mini-sumários. As 38 pausas editoriais foram relocalizadas pela passagem de texto, sem usar cegamente os números de página antigos. As legendas centralizadas e a escala reduzida da nota manuscrita foram mantidas.
 
-## Entrega e limites
+A conferência independente encontrou zero sobreposições, zero texto ausente e zero texto fora da página. 3075 ligações e 100 marcadores conferidos. Sumário geral e mini-sumários atualizados. As tabelas de números, de cálculo do Vigia e do Amontoado permanecem inteiras. A tabela longa do glossário mantém cabeçalho na continuação.
 
-PDF e HTML atualizados para a edição 232. As folhas de mesa e as regras permanecem iguais. As edições anteriores foram preservadas. Não houve nova simulação nem alteração dos números do jogo.
+HTML conferido em 390 e 1.180 pixels, inclusive tabela, ficha e sequência do novo exemplo. As folhas de mesa foram extraídas novamente para acompanhar as remissões da edição atual.
 
-Esta é uma revisão editorial e visual; o retorno de leitura e uso com mestres continua sendo útil. Os desenhos mantêm o idioma japonês da fonte já aprovada. Próxima frente: retorno dos leitores, sem iniciar automaticamente outro lote de regras.
+## Teste independente com mestres
+
+Preparado o roteiro `apoio-clareza-exemplo-233/teste-com-mestres.txt`, também incluído no pacote local. Ele pede a dois leitores que preparem uma missão, reconstruam a ficha, resolvam ações e diferenciem os exemplos antigos da base atual, registrando dúvidas e páginas consultadas.
+
+**Esse teste com pessoas ainda não foi realizado.** A conferência acima é editorial, aritmética e visual. A base de inimigos continua experimental e esta alteração não equivale a observar seu equilíbrio em mesa. Nenhuma nova simulação foi iniciada.
