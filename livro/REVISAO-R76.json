@@ -1,0 +1,26 @@
+{
+  "revisao": "R76",
+  "base": "R75",
+  "paginas": 428,
+  "descricao": "O capítulo 16 explica como obter uma invocação e montar sua ficha. O capítulo 17 ensina a usar essa ficha em campo. Os dois mini-sumários acompanham a nova ordem.",
+  "capitulos_reordenados": [
+    {
+      "numero": 16,
+      "titulo": "Construir invocações",
+      "pagina": 371
+    },
+    {
+      "numero": 17,
+      "titulo": "Invocações em campo",
+      "pagina": 392
+    }
+  ],
+  "mini_sumarios": {
+    "16": 370,
+    "17": 391
+  },
+  "sha256": {
+    "claro": "e61057182a3ad12a0d10885f6c9f0d20ac111e8a39a58290e2be7355704de0a9",
+    "noturno": "d0e021a47425bcb055bb5ad965bf9f64a0b4af00f559892863358bc2c1a1ea9c"
+  }
+}

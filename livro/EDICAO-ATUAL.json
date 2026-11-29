@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R75",
+  "revisao": "R76",
   "paginas": 428,
-  "revisado_em": "2026-11-28T22:46:23-03:00",
+  "revisado_em": "2026-11-28T23:11:37-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,15 +11,15 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "3d537233affb1e8744efc284a2964a09e0cfae5dcbfb0d960b8dbd84894708c4",
+    "sha256": "e61057182a3ad12a0d10885f6c9f0d20ac111e8a39a58290e2be7355704de0a9",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Vinho e pêssego",
-    "sha256": "899acbcfec439b2adc3a60e131fb9b41d653215370510c326e5124c2d76e4cf3",
+    "sha256": "d0e021a47425bcb055bb5ad965bf9f64a0b4af00f559892863358bc2c1a1ea9c",
     "url": "https://ciclo-maldito.vercel.app/noturno"
   },
-  "conteudo": "A página 372 esclarece quem pode transferir ou usar uma atuação básica depois de trocar uma invocação. O novo exemplo distingue a atuação básica, o Movimento e a Reação coletiva.",
+  "conteudo": "O capítulo 16 explica como obter uma invocação e montar sua ficha. O capítulo 17 ensina a usar essa ficha em campo. Os dois mini-sumários acompanham a nova ordem.",
   "mini_sumarios": 21
 }
