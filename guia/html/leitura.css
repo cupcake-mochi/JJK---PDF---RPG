@@ -42,3 +42,10 @@ p.historico{border:1px solid #ded4d9;border-left:4px solid #9e2358;background:#f
 /* REVISAO VISUAL 232: legenda vinculada à arte, sem alterar a largura das regras. */
 .abertura229 figcaption,.editorial-pausa figcaption,.editorial230 figcaption,.editorial231 figcaption{text-align:center}
 .editorial231.nota-acordo232{max-width:450px}
+
+.pauta-impressa{margin:.3rem 0 1rem}
+.pauta-impressa:before,.pauta-2:after,.pauta-3:after{display:block;content:"";height:1.25em;border-bottom:1px solid #93808b}
+.pauta-3{padding-bottom:1.25em;border-bottom:1px solid #93808b}
+
+.campo-para-resposta::after{content:"";display:block;min-height:1.35em;border-bottom:1px solid #93808b;margin-bottom:.65em}
+@media print{.campo-para-resposta{break-inside:avoid}.campo-para-resposta::after{min-height:1.8em}}

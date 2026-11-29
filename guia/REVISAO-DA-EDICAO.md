@@ -1,11 +1,7 @@
-Guia do Mestre · Edição 242 · 28 de novembro de 2026
+Guia do Mestre · Edição 245 · 28 de novembro de 2026
 
-Na página 57, o capítulo Inimigos e perigos orienta o mestre a começar com duas perícias treinadas ao criar uma criatura. Uma basta quando já descreve o que a criatura faz habitualmente. A ficha pode ficar sem perícias treinadas quando nenhuma se aplica. Cada perícia a mais deve corresponder a outra atividade habitual da criatura.
+No capítulo Inimigos e perigos, a página 53 explica quem paga para trazer de volta uma maldição domada. Quando ela usa uma especial, a ficha indica se a criatura tem uma reserva própria de PE e quanto o invocador precisa pagar.
 
-Os dois testes de resistência treinados continuam sendo uma escolha própria da base. Os Ofícios são anotados à parte. Para fichas criadas com Origem e Caminho, valem os treinos previstos nessas regras.
+As folhas de preparação de missão (p. 114), estado e socorro (p. 126) e projeto e entrega (p. 132) aproximam as perguntas do espaço para responder. Na página 338, o mestre pode abrir a ficha de Reserva Condensada na página 350 ou ler a explicação na 349.
 
-Na página 201, as atividades do Vigia da oficina explicam seus quatro treinos. Ele observa quem chega, avalia as intenções dos visitantes, segue invasores sem ser visto e corre atrás deles quando fogem. A ficha pronta começa na página 202.
-
-A revisão simulou a primeira leitura com criaturas de zero, uma, duas e três perícias antes de consultar o Vigia. O PDF tem 441 páginas. Três mudaram na comparação com a edição 241. Foram inspecionadas as páginas 56 a 58 e 200 a 203. As tabelas e os parágrafos da orientação cabem inteiros. A conferência dos 100 documentos e das 3.012 ligações do PDF passou. Os dois trechos também foram lidos no HTML em larguras de celular e de computador.
-
-A revisão visual percorreu as 441 páginas em cada tema. As pautas de fichas e tabelas ganharam contraste, assim como as grades, setas e marcadores dos mapas. A planta da página 8 separa o rótulo da entrada do contorno do pátio. No canal da página 32, as pontas das setas indicam o sentido da corrente e da travessia. As seis folhas para impressão usam a mesma diagramação da edição clara.
+A edição clara e a noturna têm 443 páginas, 101 marcadores e 3.026 links cada. A revisão incluiu a leitura integral do Guia e a conferência das 58 páginas que mudaram visualmente desde a edição 244. A versão em HTML acompanha esta edição. As seis folhas avulsas para a mesa correspondem às páginas 107 a 112 do Guia.

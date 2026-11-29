@@ -1,13 +1,13 @@
 {
-  "edicao": 242,
+  "edicao": 245,
   "data": "2026-11-28",
   "titulo": "Ciclo Maldito — Guia do Mestre",
-  "paginas": 441,
+  "paginas": 443,
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "bf9520cb5f3c3ade80f5f8d40139d0074292abc6b567fc7fd9bd316fda8bc5c2",
+  "sha256": "1591aae8c3d78ab008f7b1e69960bead7dce05fbadabcf96838c262e3a5153e9",
   "mini_sumarios": 10,
   "ilustracoes_narrativas": 60,
-  "esquemas_adicionados": 8,
+  "esquemas_adicionados": 7,
   "url": "https://ciclo-maldito.vercel.app/mestre",
   "html": "https://ciclo-maldito.vercel.app/mestre/leitura",
   "fontes": "cupcake-mochi/JJK---Project / guia-do-mestre",
@@ -15,24 +15,26 @@
   "pausas_adicionadas": 38,
   "idioma_imagens": "ja",
   "paginacao_preservada": true,
-  "revisao_editorial": "Duas perícias treinadas são o ponto de partida para criar inimigos. A página 57 explica quando escolher menos ou mais. Na página 201, cada treino do Vigia corresponde a uma atividade da criatura.",
-  "paginas_reinspecionadas": 7,
+  "revisao_editorial": "A edição revê os custos de invocações, os exemplos de uso de energia, as fichas de preparação e os destinos das remissões nos dois temas.",
+  "paginas_reinspecionadas": 443,
   "noturno": {
     "pdf": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
-    "sha256": "4143d906017ebf0deee7a97465396d020aca58f94a9a094ed526697c5a642e11",
+    "sha256": "e4cf79cfd3bfb700c0e09a90b3d0e9e406eed3c1cceb583b5edb3b0e36729f66",
     "paleta": "Vinho e pêssego",
     "url": "https://ciclo-maldito.vercel.app/mestre/noturno"
   },
   "revisao_visual": {
-    "paginas_por_tema": 441,
-    "tabelas": 298,
+    "paginas_por_tema": 443,
+    "tabelas": 297,
     "mapas": 10,
-    "esquemas": 8,
-    "paginas_com_pautas_reforcadas": 259
+    "esquemas": 7,
+    "paginas_modificadas_por_tema_desde_a_edicao_244": 58
   },
   "folhas": {
     "pdf": "Ciclo-Maldito-Folhas-para-a-Mesa.pdf",
-    "sha256": "89d5876bad19607ab059b9abf38548ded7c7ddb97e717a397a80e0c09b2046ec",
-    "url": "https://ciclo-maldito.vercel.app/mestre/folhas"
-  }
+    "sha256": "e38ca55fbd0658186bc7e7f717db683c3c62cfc4907bc9de6c4261daf0ef0a71",
+    "url": "https://ciclo-maldito.vercel.app/mestre/folhas",
+    "paginas": 6
+  },
+  "edicao_anterior_para_comparacao": 244
 }

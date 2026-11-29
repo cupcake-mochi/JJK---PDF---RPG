@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R71",
-  "paginas": 423,
-  "revisado_em": "2026-11-28T17:56:03-03:00",
+  "revisao": "R74",
+  "paginas": 428,
+  "revisado_em": "2026-11-28T22:28:00-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,15 +11,15 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "7e621685340c428f12752df5ca28bb0141db112dc10a450e32910821699a16cb",
+    "sha256": "187e86fbe5edf34a568ff616a9fca896429eacc28322496eb129070b0e35627b",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Vinho e pêssego",
-    "sha256": "89fef9710b1962ea2c85e7189dd4a9ec84f3f77039a883db99d0057ab59e4ac2",
+    "sha256": "c7eaf90e5a79a26ed1b49c405ab9bb155354bf31b66bdae96b06c9bf96a7647e",
     "url": "https://ciclo-maldito.vercel.app/noturno"
   },
-  "conteudo": "Os 21 mini-sumários têm ilustrações ou esquemas de consulta. O Glossário e o Índice permitem buscar pela letra inicial.",
+  "conteudo": "A revisão esclarece a criação e o comando de invocações, o uso de recursos e a duração dos efeitos. Os 21 capítulos têm mini-sumários clicáveis.",
   "mini_sumarios": 21
 }

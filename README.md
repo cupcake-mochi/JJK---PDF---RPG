@@ -2,7 +2,7 @@
 
 Material de mesa de um sistema de RPG de Jujutsu Kaisen, para um server de guilda com **5 a 7 mestres ativos** e **personagem persistente entre mesas**. Material de fã, gratuito, sem fins comerciais.
 
-**Livro atual: Ciclo Maldito R71**, em **21 capítulos e 423 páginas**, com versões clara e noturna vinho e pêssego. Os 21 mini-sumários têm ilustrações ou esquemas de consulta. O Glossário e o Índice permitem buscar pela letra inicial. As peças de apoio conservam a integração da R53.
+**Livro atual: Ciclo Maldito R74**, em **21 capítulos e 428 páginas**, com versões clara e noturna vinho e pêssego. Os 21 mini-sumários têm ilustrações ou esquemas de consulta. O Glossário e o Índice permitem buscar pela letra inicial. As peças de apoio conservam a integração da R53.
 
 - [Ler a versão clara](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf).
 - [Ler a versão noturna](https://ciclo-maldito.vercel.app/noturno).
@@ -11,7 +11,7 @@ Os dois arquivos são publicados pela Vercel a partir da branch `main` deste rep
 
 ## Guia do Mestre
 
-Edição 242, com 441 páginas, dez mini-sumários, 60 inserções narrativas e oito esquemas.
+Edição 245, com 443 páginas, dez mini-sumários e seis folhas para a mesa.
 
 - [Guia do Mestre em PDF, versão clara](https://ciclo-maldito.vercel.app/mestre).
 - [Guia do Mestre em PDF, versão noturna](https://ciclo-maldito.vercel.app/mestre/noturno).

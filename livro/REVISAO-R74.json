@@ -1,0 +1,14 @@
+{
+  "revisao": "R74",
+  "base": "R73",
+  "substitui_na_vercel": "R71",
+  "paginas": 428,
+  "capitulos": 21,
+  "descricao": "A revisão esclarece a criação e o comando de invocações, o uso de recursos e a duração dos efeitos. Os 21 capítulos têm mini-sumários clicáveis.",
+  "verbetes_do_indice": 454,
+  "links_internos_por_tema": 4140,
+  "sha256": {
+    "claro": "187e86fbe5edf34a568ff616a9fca896429eacc28322496eb129070b0e35627b",
+    "noturno": "c7eaf90e5a79a26ed1b49c405ab9bb155354bf31b66bdae96b06c9bf96a7647e"
+  }
+}
