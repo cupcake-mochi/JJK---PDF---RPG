@@ -1,0 +1,14 @@
+{
+  "revisao": "R75",
+  "base": "R74",
+  "paginas": 428,
+  "capitulos": 21,
+  "descricao": "A página 372 esclarece quem pode transferir ou usar uma atuação básica depois de trocar uma invocação. O novo exemplo distingue a atuação básica, o Movimento e a Reação coletiva.",
+  "paginas_alteradas": [
+    372
+  ],
+  "sha256": {
+    "claro": "3d537233affb1e8744efc284a2964a09e0cfae5dcbfb0d960b8dbd84894708c4",
+    "noturno": "899acbcfec439b2adc3a60e131fb9b41d653215370510c326e5124c2d76e4cf3"
+  }
+}

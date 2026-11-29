@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R74",
+  "revisao": "R75",
   "paginas": 428,
-  "revisado_em": "2026-11-28T22:28:00-03:00",
+  "revisado_em": "2026-11-28T22:46:23-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,15 +11,15 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "187e86fbe5edf34a568ff616a9fca896429eacc28322496eb129070b0e35627b",
+    "sha256": "3d537233affb1e8744efc284a2964a09e0cfae5dcbfb0d960b8dbd84894708c4",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Vinho e pêssego",
-    "sha256": "c7eaf90e5a79a26ed1b49c405ab9bb155354bf31b66bdae96b06c9bf96a7647e",
+    "sha256": "899acbcfec439b2adc3a60e131fb9b41d653215370510c326e5124c2d76e4cf3",
     "url": "https://ciclo-maldito.vercel.app/noturno"
   },
-  "conteudo": "A revisão esclarece a criação e o comando de invocações, o uso de recursos e a duração dos efeitos. Os 21 capítulos têm mini-sumários clicáveis.",
+  "conteudo": "A página 372 esclarece quem pode transferir ou usar uma atuação básica depois de trocar uma invocação. O novo exemplo distingue a atuação básica, o Movimento e a Reação coletiva.",
   "mini_sumarios": 21
 }
