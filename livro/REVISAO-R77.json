@@ -1,0 +1,29 @@
+{
+  "revisao": "R77",
+  "base": "R76",
+  "paginas": 426,
+  "descricao": "O capítulo 5 reúne as escolhas de cada Origem e mostra quando usar suas capacidades e quantas vezes. O capítulo 2 distingue as rolagens e explica os custos das capacidades de Origem e o que acontece ao encerrar uma condição.",
+  "capitulos_revisados": [
+    {
+      "numero": 2,
+      "titulo": "Regras gerais",
+      "paginas_alteradas": [
+        13,
+        14,
+        16
+      ]
+    },
+    {
+      "numero": 5,
+      "titulo": "Origens",
+      "mini_sumario": 71,
+      "primeira_pagina": 72,
+      "ultima_pagina": 101
+    }
+  ],
+  "mini_sumarios": 21,
+  "sha256": {
+    "claro": "39a01c4705af47587e510997fc9caa5f6fe85e87b6dd9c3a6d091c6a06da5fe6",
+    "noturno": "31cc58842727f95edbc223270380ef2f10da07af3e57a3f6193b773289d694eb"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R76",
-  "paginas": 428,
-  "revisado_em": "2026-11-30T17:56:03-03:00",
+  "revisao": "R77",
+  "paginas": 426,
+  "revisado_em": "2026-12-12T17:54:14-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,15 +11,15 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "28d63422cee2891a97964ab1fd308f578a01109a6ac0334b14e3d65728e8368d",
+    "sha256": "39a01c4705af47587e510997fc9caa5f6fe85e87b6dd9c3a6d091c6a06da5fe6",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Vinho e pêssego",
-    "sha256": "62671d6d65dc26824d7a542128e97e9c7a9aac1aa049b62fd4b587328d9fe754",
+    "sha256": "31cc58842727f95edbc223270380ef2f10da07af3e57a3f6193b773289d694eb",
     "url": "https://ciclo-maldito.vercel.app/noturno"
   },
-  "conteudo": "O capítulo 16 explica como obter uma invocação e montar sua ficha. O capítulo 17 ensina a usar essa ficha em campo. Os dois mini-sumários acompanham a nova ordem. O link da ficha digital abre a ficha oficial nova.",
+  "conteudo": "O capítulo 5 reúne as escolhas de cada Origem e mostra quando usar suas capacidades e quantas vezes. O capítulo 2 distingue as rolagens e explica os custos das capacidades de Origem e o que acontece ao encerrar uma condição.",
   "mini_sumarios": 21
 }
