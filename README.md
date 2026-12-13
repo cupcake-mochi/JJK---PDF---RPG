@@ -2,13 +2,13 @@
 
 Material de mesa de um sistema de RPG de Jujutsu Kaisen, para um server de guilda com **5 a 7 mestres ativos** e **personagem persistente entre mesas**. Material de fã, gratuito, sem fins comerciais.
 
-**Livro atual: Ciclo Maldito R78**, em **21 capítulos e 426 páginas**, com versões clara e noturna vinho e pêssego. Os 21 mini-sumários têm ilustrações ou esquemas de consulta. O Glossário e o Índice permitem buscar pela letra inicial. As peças de apoio conservam a integração da R53.
+**Livro atual: Ciclo Maldito R78 · F1 Carmim**, em **21 capítulos e 612 páginas por edição**. A Clara usa papel marfim e destaques em carmim. A Noturna usa fundo escuro, com texto marfim e navegação dourada. As duas edições compartilham a capa de Suguru Geto e o texto de regras da R78.
 
 - [Ler a versão clara](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf).
 - [Ler a versão noturna](https://ciclo-maldito.vercel.app/noturno).
 - [FAQ da guilda](livro/FAQ-DA-GUILDA.md).
 
-Os dois arquivos são publicados pela Vercel a partir da branch `main` deste repositório. A edição e os hashes ficam em `livro/EDICAO-ATUAL.json`.
+Os dois arquivos são publicados pela Vercel a partir da branch `main` deste repositório. A edição e os hashes ficam em `livro/EDICAO-ATUAL.json`. Consulte as [decisões e mudanças da edição Carmim](livro/EDICAO-CARMIM.md).
 
 ## Guia do Mestre
 

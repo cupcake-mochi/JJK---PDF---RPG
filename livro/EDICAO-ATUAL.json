@@ -1,7 +1,7 @@
 {
   "livro": "Ciclo Maldito",
   "revisao": "R78",
-  "paginas": 426,
+  "paginas": 612,
   "revisado_em": "2026-12-13T15:17:38-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
@@ -11,15 +11,30 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "45a1215621f81d25770ace50ea104950db5f2ab474e7501386b92e73fce0fd37",
-    "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf"
+    "sha256": "f2c6ba4137038e5114262dda7f987e06504000363b125536da2a92ec227a2c8f",
+    "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf",
+    "bytes": 97619511,
+    "paleta": "Marfim e carmim"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
-    "paleta": "Vinho e pêssego",
-    "sha256": "58c8cac56fee31aa5c5df7ca186a8438e5f7e35731ea1c12499f2052effa71fe",
-    "url": "https://ciclo-maldito.vercel.app/noturno"
+    "paleta": "Preto quente, marfim, carmim e dourado",
+    "sha256": "a92594312024c87231eca36aece43aeb97a07755b57b0bc584d8d11c6d41c0f5",
+    "url": "https://ciclo-maldito.vercel.app/noturno",
+    "bytes": 97228632
   },
   "conteudo": "A R78 revisa os 21 capítulos, da criação do personagem às opções em combate. Os exemplos mostram como calcular custos, resolver a queda a 0 PV e acompanhar as ações das invocações. A Consulta rápida reúne as regras de turno, dano e socorro. O Glossário e o Índice levam às regras completas.",
-  "mini_sumarios": 21
+  "mini_sumarios": 21,
+  "edicao_visual": "F1 Carmim · rodada 30",
+  "publicada_em": "2026-12-13",
+  "marcadores": 499,
+  "links_internos_por_tema": 12888,
+  "links_externos_por_tema": 16,
+  "notas_da_edicao": "EDICAO-CARMIM.md",
+  "capa": {
+    "personagem": "Suguru Geto",
+    "ilustracao": "福楽 (Fukura)",
+    "fonte": "https://www.pixiv.net/artworks/104613163",
+    "imagem_na_coletanea": 71
+  }
 }
