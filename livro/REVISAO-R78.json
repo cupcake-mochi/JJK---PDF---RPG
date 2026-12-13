@@ -1,0 +1,15 @@
+{
+  "revisao": "R78",
+  "base": "R77",
+  "paginas": 426,
+  "descricao": "A R78 revisa os 21 capítulos, da criação do personagem às opções em combate. Os exemplos mostram como calcular custos, resolver a queda a 0 PV e acompanhar as ações das invocações. A Consulta rápida reúne as regras de turno, dano e socorro. O Glossário e o Índice levam às regras completas.",
+  "capitulos": 21,
+  "mini_sumarios": 21,
+  "verbetes": 105,
+  "assuntos_no_indice": 474,
+  "links_internos_por_tema": 5238,
+  "sha256": {
+    "claro": "45a1215621f81d25770ace50ea104950db5f2ab474e7501386b92e73fce0fd37",
+    "noturno": "58c8cac56fee31aa5c5df7ca186a8438e5f7e35731ea1c12499f2052effa71fe"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R77",
+  "revisao": "R78",
   "paginas": 426,
-  "revisado_em": "2026-12-12T17:54:14-03:00",
+  "revisado_em": "2026-12-13T15:17:38-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,15 +11,15 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "39a01c4705af47587e510997fc9caa5f6fe85e87b6dd9c3a6d091c6a06da5fe6",
+    "sha256": "45a1215621f81d25770ace50ea104950db5f2ab474e7501386b92e73fce0fd37",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Vinho e pêssego",
-    "sha256": "31cc58842727f95edbc223270380ef2f10da07af3e57a3f6193b773289d694eb",
+    "sha256": "58c8cac56fee31aa5c5df7ca186a8438e5f7e35731ea1c12499f2052effa71fe",
     "url": "https://ciclo-maldito.vercel.app/noturno"
   },
-  "conteudo": "O capítulo 5 reúne as escolhas de cada Origem e mostra quando usar suas capacidades e quantas vezes. O capítulo 2 distingue as rolagens e explica os custos das capacidades de Origem e o que acontece ao encerrar uma condição.",
+  "conteudo": "A R78 revisa os 21 capítulos, da criação do personagem às opções em combate. Os exemplos mostram como calcular custos, resolver a queda a 0 PV e acompanhar as ações das invocações. A Consulta rápida reúne as regras de turno, dano e socorro. O Glossário e o Índice levam às regras completas.",
   "mini_sumarios": 21
 }
