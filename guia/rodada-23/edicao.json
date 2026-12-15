@@ -1,0 +1,45 @@
+{
+  "rodada": 23,
+  "texto": 246,
+  "livro_de_regras": "R78",
+  "arquivos": [
+    {
+      "tema": "Clara",
+      "arquivo": "Ciclo-Maldito-Guia-do-Mestre.pdf",
+      "bytes": 88415589,
+      "sha256": "5f2f42eebdda221797190dc35aa5b320edb2fe289a4286f9ecc12ed0d0b3475b",
+      "paginas": 575,
+      "url": "https://ciclo-maldito.vercel.app/mestre/previa"
+    },
+    {
+      "tema": "Noturna",
+      "arquivo": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
+      "bytes": 88466801,
+      "sha256": "40de32d3975ad949de09980e7f8446535ca0ca33889ef8ba9647167b72d9a016",
+      "paginas": 575,
+      "url": "https://ciclo-maldito.vercel.app/mestre/previa/noturno"
+    },
+    {
+      "tema": "Fichas",
+      "arquivo": "Ciclo-Maldito-Fichas-para-a-Mesa.pdf",
+      "bytes": 366299,
+      "sha256": "e467273f9993d2e3bce315066cebb26cadd3ead7edaaf7e32cbdf41f14d506d0",
+      "paginas": 6,
+      "url": "https://ciclo-maldito.vercel.app/mestre/previa/fichas"
+    }
+  ],
+  "guia": {
+    "paginas": 575,
+    "correspondencia": 571,
+    "marcadores": 691,
+    "internos": 10026,
+    "externos": 277,
+    "imagens_reutilizadas": [],
+    "novas": 58,
+    "min_ppi": 186
+  },
+  "fichas": {
+    "remissoes": 48,
+    "internos": 3
+  }
+}
