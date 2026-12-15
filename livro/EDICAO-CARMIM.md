@@ -1,6 +1,6 @@
 # Ciclo Maldito · Edição Carmim
 
-A rodada 30 traz a nova diagramação do Livro de Regras. Cada edição tem 612 páginas e reúne os 21 capítulos da R78.
+A R79 mantém a capa e a paginação da edição Carmim. A versão clara e a noturna têm os mesmos 21 capítulos em 612 páginas.
 
 ## Capa e paleta
 
@@ -13,11 +13,11 @@ Ilustração de Suguru Geto por 福楽 (Fukura). A equipe do projeto aplicou o t
 
 ## Miolo e navegação
 
-- O texto de regras segue a R78. A nova paginação acomoda as aberturas, as ilustrações e o espaço de leitura entre elementos.
-- Os 21 mini-sumários, os 499 marcadores e os 12.888 links internos ajudam a alternar entre regras, exemplos e consultas. A capa abre o sumário.
+- Na página 550, a tabela de troca de invocações leva em conta quem já gastou ou transferiu uma atuação no ciclo atual.
+- Os 21 mini-sumários, os 499 marcadores e os 12.874 links internos ajudam a alternar entre regras, exemplos e consultas. A capa abre o sumário.
 - As trilhas têm páginas próprias e destacam os níveis correspondentes a cada página. As abas em Origens mostram a opção ativa.
 - Os sete campos da ficha na p. 89 mantêm o preenchimento no PDF. O visto vetorial melhora a leitura nos dois temas.
-- Nos arquivos de distribuição, parte das ilustrações JPEG recebeu compressão adicional para publicação direta pelo GitHub. As dimensões das imagens, a arte da capa, o texto selecionável e a navegação foram preservados.
+- As versões de leitura usam ilustrações compactadas. O texto continua selecionável e os links levam às mesmas páginas nos dois temas.
 
 O tamanho e o hash SHA-256 de cada PDF constam em [EDICAO-ATUAL.json](EDICAO-ATUAL.json).
 

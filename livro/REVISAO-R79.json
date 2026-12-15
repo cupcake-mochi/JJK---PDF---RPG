@@ -1,0 +1,17 @@
+{
+  "revisao": "R79",
+  "paginas": 612,
+  "edicao_visual": "F1 Carmim · rodada 31",
+  "publicada_em": "2026-12-15",
+  "mini_sumarios": 21,
+  "marcadores": 499,
+  "links_internos_por_tema": 12874,
+  "links_externos_por_tema": 18,
+  "base": "R78",
+  "capitulos": 21,
+  "descricao": "A R79 revisa a redação do Livro do Jogador e mantém as 612 páginas da edição Carmim. Em Construir invocações, a página 524 explica quem escolhe a habilidade básica. Na página 550, a tabela mostra quando uma invocação pode receber uma atuação depois da troca.",
+  "sha256": {
+    "claro": "7b0129dcfc64aae292c88eb4c21284b4dacd1d76fe0e33b373432e92c04cfc7e",
+    "noturno": "47cd06996406c1585265c4f98c9072f08d5566ad9f3a6072d08a8fb61d10553f"
+  }
+}

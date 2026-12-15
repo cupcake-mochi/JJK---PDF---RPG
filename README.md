@@ -2,7 +2,7 @@
 
 Material de mesa de um sistema de RPG de Jujutsu Kaisen, para um server de guilda com **5 a 7 mestres ativos** e **personagem persistente entre mesas**. Material de fã, gratuito, sem fins comerciais.
 
-**Livro atual: Ciclo Maldito R78 · F1 Carmim**, em **21 capítulos e 612 páginas por edição**. A Clara usa papel marfim e destaques em carmim. A Noturna usa fundo escuro, com texto marfim e navegação dourada. As duas edições compartilham a capa de Suguru Geto e o texto de regras da R78.
+**Livro atual: Ciclo Maldito R79 · F1 Carmim**, em **21 capítulos e 612 páginas por edição**. A Clara usa papel marfim e destaques em carmim. A Noturna usa fundo escuro, com texto marfim e navegação dourada. As duas edições compartilham a capa de Suguru Geto e a mesma paginação. A [R79](livro/REVISAO-R79.json) revisa a redação e esclarece a troca de invocações na página 550.
 
 - [Ler a versão clara](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf).
 - [Ler a versão noturna](https://ciclo-maldito.vercel.app/noturno).

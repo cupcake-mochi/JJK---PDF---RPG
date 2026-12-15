@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R78",
+  "revisao": "R79",
   "paginas": 612,
-  "revisado_em": "2026-12-13T15:17:38-03:00",
+  "revisado_em": "2026-12-15T15:38:02-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,25 +11,25 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "f2c6ba4137038e5114262dda7f987e06504000363b125536da2a92ec227a2c8f",
+    "sha256": "7b0129dcfc64aae292c88eb4c21284b4dacd1d76fe0e33b373432e92c04cfc7e",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf",
-    "bytes": 97619511,
+    "bytes": 76790313,
     "paleta": "Marfim e carmim"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Preto quente, marfim, carmim e dourado",
-    "sha256": "a92594312024c87231eca36aece43aeb97a07755b57b0bc584d8d11c6d41c0f5",
+    "sha256": "47cd06996406c1585265c4f98c9072f08d5566ad9f3a6072d08a8fb61d10553f",
     "url": "https://ciclo-maldito.vercel.app/noturno",
-    "bytes": 97228632
+    "bytes": 69958273
   },
-  "conteudo": "A R78 revisa os 21 capítulos, da criação do personagem às opções em combate. Os exemplos mostram como calcular custos, resolver a queda a 0 PV e acompanhar as ações das invocações. A Consulta rápida reúne as regras de turno, dano e socorro. O Glossário e o Índice levam às regras completas.",
+  "conteudo": "A R79 revisa a redação do Livro do Jogador e mantém as 612 páginas da edição Carmim. Em Construir invocações, a página 524 explica quem escolhe a habilidade básica. Na página 550, a tabela mostra quando uma invocação pode receber uma atuação depois da troca.",
   "mini_sumarios": 21,
-  "edicao_visual": "F1 Carmim · rodada 30",
-  "publicada_em": "2026-12-13",
+  "edicao_visual": "F1 Carmim · rodada 31",
+  "publicada_em": "2026-12-15",
   "marcadores": 499,
-  "links_internos_por_tema": 12888,
-  "links_externos_por_tema": 16,
+  "links_internos_por_tema": 12874,
+  "links_externos_por_tema": 18,
   "notas_da_edicao": "EDICAO-CARMIM.md",
   "capa": {
     "personagem": "Suguru Geto",
