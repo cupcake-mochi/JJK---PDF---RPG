@@ -12,7 +12,9 @@ Os dois arquivos são publicados pela Vercel a partir da branch `main` deste rep
 
 ## Guia do Mestre
 
-A prévia de leitura da rodada 23 reúne o Guia completo nas versões [Clara](https://ciclo-maldito.vercel.app/mestre/previa) e [Noturna](https://ciclo-maldito.vercel.app/mestre/previa/noturno). Cada PDF tem 575 páginas e usa o texto da edição 246, com o Livro de Regras R78 como referência. As duas versões têm a mesma paginação e navegação. Consulte os [dados dos arquivos](guia/rodada-23/edicao.json).
+A prévia de leitura da rodada 24 reúne o Guia completo nas versões [Clara](https://ciclo-maldito.vercel.app/mestre/previa) e [Noturna](https://ciclo-maldito.vercel.app/mestre/previa/noturno). Cada PDF tem 575 páginas e usa o texto da edição 246, com o Livro de Regras R78 como referência. As duas versões têm a mesma paginação e navegação. Consulte os [dados dos arquivos](guia/rodada-24/edicao.json).
+
+Na rodada 24, o sumário e os 758 marcadores levam ao início das seções, inclusive quando duas delas dividem a página. As remissões de Ritual e Testes acompanham a paginação do Livro de Regras R78. A página 378 reúne atalhos para os três guardas e a 457 dá mais espaço para registrar o acordo. As ilustrações de Parkour, retirada e empréstimo foram revistas junto com os créditos.
 
 A paleta Ouro Velho acompanha a capa e diferencia os títulos e atalhos. O índice por assunto na página 215 leva aos casos. As tabelas longas repetem o cabeçalho e os mapas mantêm as posições dos exemplos. O glossário sem revelações começa na página 555. A seção seguinte avisa sobre revelações da trama. Os créditos das ilustrações começam na página 566, com links para as fontes. A autoria da arte de capa ainda está em pesquisa.
 
