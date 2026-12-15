@@ -1,0 +1,31 @@
+{
+  "titulo": "Ciclo Maldito — Guia do Mestre",
+  "tipo": "Prévia de leitura",
+  "rodada": 12,
+  "edicao_texto": 246,
+  "paginas": 506,
+  "trecho_novo": [
+    181,
+    204
+  ],
+  "creditos": [
+    501,
+    506
+  ],
+  "arquivos": [
+    {
+      "tema": "Clara",
+      "arquivo": "Ciclo-Maldito-Guia-do-Mestre.pdf",
+      "sha256": "fc9aae1797201c0adacfa078220c281961a2bd70e7ecc779cd7f131a666010be",
+      "bytes": 86749482,
+      "url": "https://ciclo-maldito.vercel.app/mestre/previa"
+    },
+    {
+      "tema": "Noturna",
+      "arquivo": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
+      "sha256": "557974155a764fb148c7175ad00647f28ea3e56a097211b1e1f95f0de9387103",
+      "bytes": 86756243,
+      "url": "https://ciclo-maldito.vercel.app/mestre/previa/noturno"
+    }
+  ]
+}

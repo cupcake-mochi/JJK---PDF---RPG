@@ -35,6 +35,16 @@
       "source": "/mestre/folhas",
       "destination": "/guia/Ciclo-Maldito-Folhas-para-a-Mesa.pdf",
       "permanent": false
+    },
+    {
+      "source": "/mestre/previa",
+      "destination": "/guia/rodada-12/Ciclo-Maldito-Guia-do-Mestre.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/mestre/previa/noturno",
+      "destination": "/guia/rodada-12/Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
+      "permanent": false
     }
   ],
   "headers": [

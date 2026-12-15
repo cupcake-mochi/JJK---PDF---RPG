@@ -12,12 +12,16 @@ Os dois arquivos são publicados pela Vercel a partir da branch `main` deste rep
 
 ## Guia do Mestre
 
-Edição 245, com 443 páginas, dez mini-sumários e seis folhas para a mesa.
+A prévia de leitura da rodada 12 está disponível nas versões [Clara](https://ciclo-maldito.vercel.app/mestre/previa) e [Noturna](https://ciclo-maldito.vercel.app/mestre/previa/noturno). São 506 páginas por tema, com o texto da edição 246. As sete novas fichas e registros ocupam as páginas 181 a 204. A diagramação dos demais apêndices continua em revisão. Consulte os [dados dos arquivos](guia/rodada-12/edicao.json).
+
+### Edição anterior
+
+Edição 245, com 443 páginas, dez mini-sumários e seis fichas para a mesa.
 
 - [Guia do Mestre em PDF, versão clara](https://ciclo-maldito.vercel.app/mestre).
 - [Guia do Mestre em PDF, versão noturna](https://ciclo-maldito.vercel.app/mestre/noturno).
 - [Ler o Guia em HTML](https://ciclo-maldito.vercel.app/mestre/leitura).
-- [Folhas para a mesa](https://ciclo-maldito.vercel.app/mestre/folhas).
+- [Fichas para a mesa](https://ciclo-maldito.vercel.app/mestre/folhas).
 
 O Guia complementa o Livro de Regras. Seus inimigos e estudos experimentais mantêm os avisos de escopo. A revisão editorial e os limites ficam em `guia/REVISAO-DA-EDICAO.md`; a edição e o hash, em `guia/EDICAO-ATUAL.json`.
 
