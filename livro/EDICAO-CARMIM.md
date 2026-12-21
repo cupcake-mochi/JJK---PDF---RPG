@@ -1,6 +1,6 @@
 # Ciclo Maldito · Edição Carmim
 
-A R79 mantém a capa e a paginação da edição Carmim. A versão clara e a noturna têm os mesmos 21 capítulos em 612 páginas.
+A R80 mantém a capa e a paginação da edição Carmim. A versão clara e a noturna têm os mesmos 21 capítulos em 612 páginas.
 
 ## Capa e paleta
 
@@ -10,6 +10,19 @@ A capa F1 Carmim foi escolhida após a comparação com a F2 e dois tratamentos 
 - A **Noturna** usa fundo quase preto com tom quente, texto marfim e dourado nos atalhos. As marcas de capítulo mantêm o carmim.
 
 Ilustração de Suguru Geto por 福楽 (Fukura). A equipe do projeto aplicou o tratamento em carmim e compôs o título. O perfil da pessoa que ilustrou a capa aparece nos créditos da p. 610, e o link para a arte está na p. 612. [Coletânea no Pixiv, imagem 71 de 102](https://www.pixiv.net/artworks/104613163).
+
+## Liberação Máxima na R80
+
+O personagem e todas as suas maldições domadas compartilham uma única recarga. Depois de usar qualquer Liberação, espere 5 rodadas completas, menos 1 a cada 2 pontos de Essência do personagem. A rodada do uso fica fora da conta. O treino em Espírito não entra no cálculo. A regra também vale para as Rupturas da Técnica Marcial.
+
+| Essência | Rodadas de espera | Próximo uso se o primeiro foi na rodada 1 |
+|---|---|---|
+| 0 ou 1 | 5 | Rodada 7 |
+| 2 ou 3 | 4 | Rodada 6 |
+| 4 ou 5 | 3 | Rodada 5 |
+| 6 | 2 | Rodada 4 |
+
+Consulte as páginas 366, 452 e 569. A Técnica Máxima mantém a regra própria da página 367.
 
 ## Miolo e navegação
 

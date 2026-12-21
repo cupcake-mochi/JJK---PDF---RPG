@@ -928,6 +928,8 @@ Quando o trunfo cobra a rodada inteira, quem paga é você, que comanda. O PE se
 
 ### Liberação Máxima
 
+**Recarga compartilhada (R80).** Se o invocador ou uma de suas domadas usar uma Liberação Máxima, todos eles esperam 5 rodadas completas, menos 1 a cada 2 pontos de Essência do invocador. A rodada do uso não conta. Trocar de domada ou de Liberação não reinicia a contagem.
+
 A Liberação é escrita antes da sessão, de Classe 3 ou maior, e não ocupa espaço da lista. Monte com os pontos da especial e some a Classe em d8. Não serve para cura. Aceita Melhorias e Restrições nos limites normais.
 
 **Custa sua rodada inteira e 50% a mais de PE que a especial da Classe**, arredondado para cima. Rodada inteira gasta Movimento, Padrão e Bônus; a Reação pessoal continua separada. Ao disparar, escolha o preço do trunfo para quem o executa:

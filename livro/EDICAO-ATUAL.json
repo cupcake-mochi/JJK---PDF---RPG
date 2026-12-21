@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R79",
+  "revisao": "R80",
   "paginas": 612,
-  "revisado_em": "2026-12-15T15:38:02-03:00",
+  "revisado_em": "2026-12-21T15:55:52-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,22 +11,22 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "7b0129dcfc64aae292c88eb4c21284b4dacd1d76fe0e33b373432e92c04cfc7e",
+    "sha256": "e423296f18df2076608b136650615aaa1ae2c338e2716c6872fba9fcc9c3969b",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf",
-    "bytes": 76790313,
+    "bytes": 78417615,
     "paleta": "Marfim e carmim"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Preto quente, marfim, carmim e dourado",
-    "sha256": "47cd06996406c1585265c4f98c9072f08d5566ad9f3a6072d08a8fb61d10553f",
+    "sha256": "cdadd299c399799de02fd4891f75cdd424dafcb51e21d4f5d265364cb9685a6d",
     "url": "https://ciclo-maldito.vercel.app/noturno",
-    "bytes": 69958273
+    "bytes": 71558455
   },
-  "conteudo": "A R79 revisa a redação do Livro do Jogador e mantém as 612 páginas da edição Carmim. Em Construir invocações, a página 524 explica quem escolhe a habilidade básica. Na página 550, a tabela mostra quando uma invocação pode receber uma atuação depois da troca.",
+  "conteudo": "A R80 acrescenta a recarga compartilhada das Liberações Máximas (p. 366), incluindo Rupturas (p. 452) e maldições domadas (p. 569). São 5 rodadas completas, menos 1 a cada 2 pontos de Essência do personagem. A rodada do uso não conta.",
   "mini_sumarios": 21,
-  "edicao_visual": "F1 Carmim · rodada 31",
-  "publicada_em": "2026-12-15",
+  "edicao_visual": "F1 Carmim · rodada 32",
+  "publicada_em": "2026-12-21",
   "marcadores": 499,
   "links_internos_por_tema": 12874,
   "links_externos_por_tema": 18,

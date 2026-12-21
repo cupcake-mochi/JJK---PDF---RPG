@@ -1,0 +1,17 @@
+{
+  "revisao": "R80",
+  "paginas": 612,
+  "edicao_visual": "F1 Carmim · rodada 32",
+  "publicada_em": "2026-12-21",
+  "mini_sumarios": 21,
+  "marcadores": 499,
+  "links_internos_por_tema": 12874,
+  "links_externos_por_tema": 18,
+  "base": "R79",
+  "capitulos": 21,
+  "descricao": "A R80 acrescenta a recarga compartilhada das Liberações Máximas (p. 366), incluindo Rupturas (p. 452) e maldições domadas (p. 569). São 5 rodadas completas, menos 1 a cada 2 pontos de Essência do personagem. A rodada do uso não conta.",
+  "sha256": {
+    "claro": "e423296f18df2076608b136650615aaa1ae2c338e2716c6872fba9fcc9c3969b",
+    "noturno": "cdadd299c399799de02fd4891f75cdd424dafcb51e21d4f5d265364cb9685a6d"
+  }
+}
