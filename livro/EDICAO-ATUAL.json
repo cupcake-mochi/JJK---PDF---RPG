@@ -2,7 +2,7 @@
   "livro": "Ciclo Maldito",
   "revisao": "R81",
   "paginas": 592,
-  "revisado_em": "2026-12-27T12:05:20-03:00",
+  "revisado_em": "2026-12-27T13:27:24-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,25 +11,25 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "60ba1ed4b487619e9a2cae9d2c527e2c098476837d71690c2b8145e020a9d760",
+    "sha256": "39b8bc542461d15bf96e52f5fafe9eceeb914ff57a2835b5bcb46f8281dec5c6",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf",
-    "bytes": 87304672,
+    "bytes": 89438027,
     "paleta": "Marfim e carmim"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Preto quente, marfim, carmim e dourado",
-    "sha256": "a6fd7d951ad4d9e799a364bf2d3abac8607b0b3e47e664fe4136ddbf84f48c91",
+    "sha256": "664834d0fd208735275b0128c66d4a157090d444dff0db03f07a36bc808dce0d",
     "url": "https://ciclo-maldito.vercel.app/noturno",
-    "bytes": 86910053
+    "bytes": 89042391
   },
   "conteudo": "A R81 reescreve o livro em texto corrido e fecha as dúvidas de regra listadas em MUDANCAS-R81.md. Preços, dados e custos seguem os da R80. A recarga das Liberações Máximas está nas p. 352, 437 e 552.",
   "mini_sumarios": 21,
   "edicao_visual": "F1 Carmim · rodada 32",
   "publicada_em": "2026-12-26",
-  "marcadores": 794,
-  "links_internos_por_tema": 12416,
-  "links_externos_por_tema": 18,
+  "marcadores": 207,
+  "links_internos_por_tema": 12401,
+  "links_externos_por_tema": 17,
   "notas_da_edicao": "EDICAO-CARMIM.md",
   "capa": {
     "personagem": "Suguru Geto",
@@ -40,28 +40,6 @@
   "mudancas_de_regra": "MUDANCAS-R81.md",
   "ultimo_ajuste": {
     "data": "2026-12-27",
-    "paginas": [
-      40,
-      65,
-      179,
-      182,
-      197,
-      238,
-      298,
-      328,
-      329,
-      371,
-      384,
-      558
-    ],
-    "indice": [
-      580,
-      581,
-      583,
-      585,
-      587,
-      590
-    ],
-    "descricao": "Ajuste de espaço entre títulos, caixas, tabelas e texto. A tabela de Formas passou da p. 329 para a 328, e a arte da 328 para a 329. A p. 298 cita a seção Derrota pelo nome atual. Nenhuma regra mudou."
+    "descricao": "89 títulos ficaram mais curtos nas páginas, nas abas, nas aberturas de capítulo e nas citações. A lista lateral do PDF traz só parte, capítulo e seção principal, com as Trilhas dentro de cada Caminho. No mesmo dia, foram corrigidos os espaços entre títulos, caixas e tabelas, e a tabela de Formas passou para a p. 328. Nenhuma regra mudou."
   }
 }

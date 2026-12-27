@@ -27,7 +27,7 @@ Consulte as páginas 352, 437 e 552. A Técnica Máxima mantém a regra própria
 ## Miolo e navegação
 
 - Na página 537, a troca de invocações leva em conta quem já gastou ou transferiu uma atuação no ciclo atual.
-- Os 21 mini-sumários, os 794 marcadores e os 12.416 links internos ajudam a alternar entre regras, exemplos e consultas. A capa abre o sumário.
+- Os 21 mini-sumários, os 207 marcadores e os 12.401 links internos ajudam a alternar entre regras, exemplos e consultas. A capa abre o sumário.
 - As trilhas têm páginas próprias e destacam os níveis correspondentes a cada página. As abas em Origens mostram a opção ativa.
 - Os sete campos da ficha na p. 85 mantêm o preenchimento no PDF. O visto vetorial melhora a leitura nos dois temas.
 - As versões de leitura usam ilustrações compactadas. O texto continua selecionável e os links levam às mesmas páginas nos dois temas.
@@ -36,7 +36,10 @@ Consulte as páginas 352, 437 e 552. A Técnica Máxima mantém a regra própria
 
 - O espaço entre títulos, caixas, tabelas e texto foi corrigido nas páginas 40, 65, 179, 182, 197, 238, 371, 384 e 558.
 - A tabela de Formas fica agora na página 328, junto do título da seção, e o índice acompanha a mudança.
-- A página 298 cita a seção Derrota pelo nome atual. Nenhuma regra mudou.
+- A página 298 cita a seção Derrota pelo nome atual.
+- 89 títulos ficaram mais curtos. "Rodadas e turnos", por exemplo, agora é "Rodadas".
+- A lista lateral do PDF traz só parte, capítulo e seção principal, com as Trilhas dentro de cada Caminho. Os outros assuntos continuam no mini-sumário de cada capítulo e no índice.
+- Nenhuma regra mudou.
 
 O tamanho e o hash SHA-256 de cada PDF constam em [EDICAO-ATUAL.json](EDICAO-ATUAL.json).
 

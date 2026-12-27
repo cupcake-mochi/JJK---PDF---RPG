@@ -1,16 +1,16 @@
 {
-  "edicao": 247,
+  "edicao": 248,
   "data": "2026-12-27",
   "titulo": "Ciclo Maldito — Guia do Mestre",
   "paginas": 546,
   "referencia_de_regras": "Livro de Regras R81",
   "edicao_visual": "Ouro Velho",
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "4b782db205cc28832a8dc58af757a0a792a4cfb07758804377cb56336eca8277",
+  "sha256": "be7c03f6223bf5e554af8354b9ef844a8e2a7ff4d6cc5533acc38a8a8798850c",
   "url": "https://ciclo-maldito.vercel.app/mestre",
   "noturno": {
     "pdf": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
-    "sha256": "66307ca3636bf59ee5d4750c729b7a31af2cc4918c74aed5e6a2c4c6a2a178b0",
+    "sha256": "7c1a39a1ff2c0c4595897eb466cc677d2d87e3596916a14ff074dc557cc28e95",
     "url": "https://ciclo-maldito.vercel.app/mestre/noturno"
   },
   "folhas": {
@@ -19,7 +19,7 @@
     "url": "https://ciclo-maldito.vercel.app/mestre/folhas",
     "paginas": 6
   },
-  "links_internos_por_tema": 10468,
+  "links_internos_por_tema": 10471,
   "links_externos_por_tema": 290,
   "marcadores": 1196,
   "artes": 132,
