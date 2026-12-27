@@ -12,22 +12,18 @@ Os dois arquivos são publicados pela Vercel a partir da branch `main` deste rep
 
 ## Guia do Mestre
 
-A prévia de leitura da rodada 24 reúne o Guia completo nas versões [Clara](https://ciclo-maldito.vercel.app/mestre/previa) e [Noturna](https://ciclo-maldito.vercel.app/mestre/previa/noturno). Cada PDF tem 575 páginas e usa o texto da edição 246, com o Livro de Regras R78 como referência. As duas versões têm a mesma paginação e navegação. Consulte os [dados dos arquivos](guia/rodada-24/edicao.json).
-
-Na rodada 24, o sumário e os 758 marcadores levam ao início das seções, inclusive quando duas delas dividem a página. As remissões de Ritual e Testes acompanham a paginação do Livro de Regras R78. A página 378 reúne atalhos para os três guardas e a 457 dá mais espaço para registrar o acordo. As ilustrações de Parkour, retirada e empréstimo foram revistas junto com os créditos.
-
-A paleta Ouro Velho acompanha a capa e diferencia os títulos e atalhos. O índice por assunto na página 215 leva aos casos. As tabelas longas repetem o cabeçalho e os mapas mantêm as posições dos exemplos. O glossário sem revelações começa na página 555. A seção seguinte avisa sobre revelações da trama. Os créditos das ilustrações começam na página 566, com links para as fontes. A autoria da arte de capa ainda está em pesquisa.
-
-O [caderno de fichas para a mesa](https://ciclo-maldito.vercel.app/mestre/previa/fichas) tem seis páginas para impressão. Para abrir as remissões entre arquivos, salve o caderno e o Guia claro na mesma pasta, mantendo os nomes originais.
-
-### Edição anterior
-
-Edição 245, com 443 páginas, dez mini-sumários e seis fichas para a mesa.
+O Guia tem 546 páginas por edição e segue as regras da R81. O capítulo 6 ensina a criar inimigos por categoria, com tabelas por nível e Ações de Chefe, e o caso 106 traz três fichas prontas. As mudanças estão em [`guia/REVISAO-DA-EDICAO.md`](guia/REVISAO-DA-EDICAO.md).
 
 - [Guia do Mestre em PDF, versão clara](https://ciclo-maldito.vercel.app/mestre).
 - [Guia do Mestre em PDF, versão noturna](https://ciclo-maldito.vercel.app/mestre/noturno).
-- [Ler o Guia em HTML](https://ciclo-maldito.vercel.app/mestre/leitura).
-- [Fichas para a mesa](https://ciclo-maldito.vercel.app/mestre/folhas).
+- [Fichas para a mesa](https://ciclo-maldito.vercel.app/mestre/folhas), com seis páginas para impressão. Para abrir os links entre os arquivos, salve as fichas e o Guia claro na mesma pasta, com os nomes originais.
+
+### Edições anteriores
+
+Estas páginas continuam no ar, mas seguem regras antigas do Livro.
+
+- Prévia da rodada 24, com 575 páginas e regras da R78: [clara](https://ciclo-maldito.vercel.app/mestre/previa), [noturna](https://ciclo-maldito.vercel.app/mestre/previa/noturno) e [fichas](https://ciclo-maldito.vercel.app/mestre/previa/fichas).
+- [Leitura em HTML](https://ciclo-maldito.vercel.app/mestre/leitura) da edição 245, de 28 de novembro de 2026.
 
 O Guia complementa o Livro de Regras. Seus inimigos e estudos experimentais mantêm os avisos de escopo. A revisão editorial e os limites ficam em `guia/REVISAO-DA-EDICAO.md`; a edição e o hash, em `guia/EDICAO-ATUAL.json`.
 

@@ -1,40 +1,28 @@
 {
-  "edicao": 245,
-  "data": "2026-11-28",
+  "edicao": 247,
+  "data": "2026-12-27",
   "titulo": "Ciclo Maldito — Guia do Mestre",
-  "paginas": 443,
+  "paginas": 546,
+  "referencia_de_regras": "Livro de Regras R81",
+  "edicao_visual": "Ouro Velho",
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "1591aae8c3d78ab008f7b1e69960bead7dce05fbadabcf96838c262e3a5153e9",
-  "mini_sumarios": 10,
-  "ilustracoes_narrativas": 60,
-  "esquemas_adicionados": 7,
+  "sha256": "4b782db205cc28832a8dc58af757a0a792a4cfb07758804377cb56336eca8277",
   "url": "https://ciclo-maldito.vercel.app/mestre",
-  "html": "https://ciclo-maldito.vercel.app/mestre/leitura",
-  "fontes": "cupcake-mochi/JJK---Project / guia-do-mestre",
-  "revisao": "REVISAO-DA-EDICAO.md",
-  "pausas_adicionadas": 38,
-  "idioma_imagens": "ja",
-  "paginacao_preservada": true,
-  "revisao_editorial": "A edição revê os custos de invocações, os exemplos de uso de energia, as fichas de preparação e os destinos das remissões nos dois temas.",
-  "paginas_reinspecionadas": 443,
   "noturno": {
     "pdf": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
-    "sha256": "e4cf79cfd3bfb700c0e09a90b3d0e9e406eed3c1cceb583b5edb3b0e36729f66",
-    "paleta": "Vinho e pêssego",
+    "sha256": "66307ca3636bf59ee5d4750c729b7a31af2cc4918c74aed5e6a2c4c6a2a178b0",
     "url": "https://ciclo-maldito.vercel.app/mestre/noturno"
-  },
-  "revisao_visual": {
-    "paginas_por_tema": 443,
-    "tabelas": 297,
-    "mapas": 10,
-    "esquemas": 7,
-    "paginas_modificadas_por_tema_desde_a_edicao_244": 58
   },
   "folhas": {
     "pdf": "Ciclo-Maldito-Folhas-para-a-Mesa.pdf",
-    "sha256": "e38ca55fbd0658186bc7e7f717db683c3c62cfc4907bc9de6c4261daf0ef0a71",
+    "sha256": "b45898774b10485723bc484036f0433f4a9aae51f4a9543516ba786fa50b125d",
     "url": "https://ciclo-maldito.vercel.app/mestre/folhas",
     "paginas": 6
   },
-  "edicao_anterior_para_comparacao": 244
+  "links_internos_por_tema": 10468,
+  "links_externos_por_tema": 290,
+  "marcadores": 1196,
+  "artes": 132,
+  "revisao": "REVISAO-DA-EDICAO.md",
+  "descricao": "O Guia passa a seguir as regras da R81 e traz a criação de inimigos por categoria, com tabelas por nível, Ações de Chefe e três fichas prontas."
 }

@@ -1,7 +1,9 @@
-Guia do Mestre · Edição 245 · 28 de novembro de 2026
+Guia do Mestre · Edição 247 · 27 de dezembro de 2026
 
-No capítulo Inimigos e perigos, a página 53 explica quem paga para trazer de volta uma maldição domada. Quando ela usa uma especial, a ficha indica se a criatura tem uma reserva própria de PE e quanto o invocador precisa pagar.
+O Guia agora segue as regras da R81 do Livro de Regras. Os trechos que mudaram tratam da dificuldade Extrema (p. 204 e 294), dos custos da maldição domada (p. 90, 138, 465, 483 e 518), da morte do invocador (p. 138, 484 e 519), do Cofre da Família (p. 121 e 442) e da proteção contra a Expansão Incompleta (p. 76 e 408).
 
-As folhas de preparação de missão (p. 114), estado e socorro (p. 126) e projeto e entrega (p. 132) aproximam as perguntas do espaço para responder. Na página 338, o mestre pode abrir a ficha de Reserva Condensada na página 350 ou ler a explicação na 349.
+A criação de inimigos, no capítulo 6 (p. 61 a 100), usa categorias, tabelas por nível e Ações de Chefe. O caso 106 (p. 273) traz três fichas prontas.
 
-A edição clara e a noturna têm 443 páginas, 101 marcadores e 3.026 links cada. A revisão incluiu a leitura integral do Guia e a conferência das 58 páginas que mudaram visualmente desde a edição 244. A versão em HTML acompanha esta edição. As seis folhas avulsas para a mesa correspondem às páginas 107 a 112 do Guia.
+As citações do Livro de Regras usam o nome da seção, que continua valendo quando a paginação muda.
+
+As edições clara e noturna têm 546 páginas, com a mesma paginação e os mesmos links. As seis folhas para a mesa abrem o Guia claro quando os dois arquivos estão na mesma pasta, com os nomes originais.
