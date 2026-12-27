@@ -17,4 +17,12 @@ A recarga é uma só. Se você ou uma das suas maldições domadas usar uma Libe
 
 Na Técnica Marcial, a mesma regra vale para as Rupturas. A Técnica Máxima mantém sua recarga própria.
 
-A regra da R80 está nas páginas [366](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf#page=366), [452](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf#page=452) e [569](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf#page=569). Ao consultar o Guia do Mestre da rodada 24, aplique essa recarga à linha de uso das tabelas nas páginas 100 e 431.
+A regra está nas páginas [352](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf#page=352), [437](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf#page=437) e [552](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf#page=552) da R81. Ao consultar o Guia do Mestre da rodada 24, aplique essa recarga à linha de uso das tabelas nas páginas 100 e 431.
+
+## O que mudou da R80 para a R81?
+
+O livro foi reescrito e algumas regras ganharam resposta. A lista completa, com as páginas, está em [Mudanças de regra](MUDANCAS-R81.md).
+
+## E o Guia do Mestre?
+
+O Guia da rodada 24 cita páginas da R78, por isso procure o assunto pelo sumário ou pelo índice do livro.

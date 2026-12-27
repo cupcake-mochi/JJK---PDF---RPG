@@ -1,0 +1,17 @@
+{
+  "revisao": "R81",
+  "paginas": 592,
+  "edicao_visual": "F1 Carmim · rodada 32",
+  "publicada_em": "2026-12-26",
+  "mini_sumarios": 21,
+  "marcadores": 794,
+  "links_internos_por_tema": 12416,
+  "links_externos_por_tema": 18,
+  "base": "R80",
+  "capitulos": 21,
+  "descricao": "A R81 reescreve o livro em texto corrido e fecha as dúvidas de regra listadas em MUDANCAS-R81.md. Preços, dados e custos seguem os da R80. A recarga das Liberações Máximas está nas p. 352, 437 e 552.",
+  "sha256": {
+    "claro": "2ee0c9e9698e07d3aad3645c5b11fb4944f25fcf1d376bc02b9c9c062d8eb826",
+    "noturno": "0054c501bef8342583de6308d46bb4c4724bb3ee6b0bd8a114c8ea5f12ef0c29"
+  }
+}
