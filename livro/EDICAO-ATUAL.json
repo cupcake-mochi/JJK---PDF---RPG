@@ -2,7 +2,7 @@
   "livro": "Ciclo Maldito",
   "revisao": "R81",
   "paginas": 592,
-  "revisado_em": "2026-12-26T22:46:23-03:00",
+  "revisado_em": "2026-12-27T12:05:20-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,17 +11,17 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "2ee0c9e9698e07d3aad3645c5b11fb4944f25fcf1d376bc02b9c9c062d8eb826",
+    "sha256": "60ba1ed4b487619e9a2cae9d2c527e2c098476837d71690c2b8145e020a9d760",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf",
-    "bytes": 86964213,
+    "bytes": 87304672,
     "paleta": "Marfim e carmim"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Preto quente, marfim, carmim e dourado",
-    "sha256": "0054c501bef8342583de6308d46bb4c4724bb3ee6b0bd8a114c8ea5f12ef0c29",
+    "sha256": "a6fd7d951ad4d9e799a364bf2d3abac8607b0b3e47e664fe4136ddbf84f48c91",
     "url": "https://ciclo-maldito.vercel.app/noturno",
-    "bytes": 86571281
+    "bytes": 86910053
   },
   "conteudo": "A R81 reescreve o livro em texto corrido e fecha as dúvidas de regra listadas em MUDANCAS-R81.md. Preços, dados e custos seguem os da R80. A recarga das Liberações Máximas está nas p. 352, 437 e 552.",
   "mini_sumarios": 21,
@@ -37,5 +37,31 @@
     "fonte": "https://www.pixiv.net/artworks/104613163",
     "imagem_na_coletanea": 71
   },
-  "mudancas_de_regra": "MUDANCAS-R81.md"
+  "mudancas_de_regra": "MUDANCAS-R81.md",
+  "ultimo_ajuste": {
+    "data": "2026-12-27",
+    "paginas": [
+      40,
+      65,
+      179,
+      182,
+      197,
+      238,
+      298,
+      328,
+      329,
+      371,
+      384,
+      558
+    ],
+    "indice": [
+      580,
+      581,
+      583,
+      585,
+      587,
+      590
+    ],
+    "descricao": "Ajuste de espaço entre títulos, caixas, tabelas e texto. A tabela de Formas passou da p. 329 para a 328, e a arte da 328 para a 329. A p. 298 cita a seção Derrota pelo nome atual. Nenhuma regra mudou."
+  }
 }

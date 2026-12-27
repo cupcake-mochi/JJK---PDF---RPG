@@ -11,7 +11,33 @@
   "capitulos": 21,
   "descricao": "A R81 reescreve o livro em texto corrido e fecha as dúvidas de regra listadas em MUDANCAS-R81.md. Preços, dados e custos seguem os da R80. A recarga das Liberações Máximas está nas p. 352, 437 e 552.",
   "sha256": {
-    "claro": "2ee0c9e9698e07d3aad3645c5b11fb4944f25fcf1d376bc02b9c9c062d8eb826",
-    "noturno": "0054c501bef8342583de6308d46bb4c4724bb3ee6b0bd8a114c8ea5f12ef0c29"
+    "claro": "60ba1ed4b487619e9a2cae9d2c527e2c098476837d71690c2b8145e020a9d760",
+    "noturno": "a6fd7d951ad4d9e799a364bf2d3abac8607b0b3e47e664fe4136ddbf84f48c91"
+  },
+  "ultimo_ajuste": {
+    "data": "2026-12-27",
+    "paginas": [
+      40,
+      65,
+      179,
+      182,
+      197,
+      238,
+      298,
+      328,
+      329,
+      371,
+      384,
+      558
+    ],
+    "indice": [
+      580,
+      581,
+      583,
+      585,
+      587,
+      590
+    ],
+    "descricao": "Ajuste de espaço entre títulos, caixas, tabelas e texto. A tabela de Formas passou da p. 329 para a 328, e a arte da 328 para a 329. A p. 298 cita a seção Derrota pelo nome atual. Nenhuma regra mudou."
   }
 }
