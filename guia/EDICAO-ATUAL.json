@@ -1,28 +1,28 @@
 {
-  "edicao": 249,
-  "data": "2026-12-27",
+  "edicao": 250,
+  "data": "2026-12-28",
   "titulo": "Ciclo Maldito — Guia do Mestre",
-  "paginas": 548,
+  "paginas": 572,
   "referencia_de_regras": "Livro de Regras R81",
   "edicao_visual": "Ouro Velho",
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "9904a933dcf1186344a2f1f19158b0acc649ba3d128e885b7f0ac81ebed251fc",
+  "sha256": "cc51d4a1621f67fec0674848c6ad3bb6df0d11ce7f7ec9d81d3ddc17f8345f88",
   "url": "https://ciclo-maldito.vercel.app/mestre",
   "noturno": {
     "pdf": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
-    "sha256": "9ae855cd8681c64783dfe62448493045742def479af396ef0129e077ae5cb0fc",
+    "sha256": "41721dcfb0dde1e8c76c08dc397b59b33a10ed94bce447b8edfdb29fced2ce15",
     "url": "https://ciclo-maldito.vercel.app/mestre/noturno"
   },
   "folhas": {
     "pdf": "Ciclo-Maldito-Folhas-para-a-Mesa.pdf",
-    "sha256": "f899b8e16e6ed8afc52e161851c4860431fd35d7aa3a0e01ef33be7a5ed81616",
+    "sha256": "8d8f4b9a16d17af25f9a726c19a283e945f042d35ecfb6d21fd6b6ea08fd25c7",
     "url": "https://ciclo-maldito.vercel.app/mestre/folhas",
-    "paginas": 6
+    "paginas": 8
   },
-  "links_internos_por_tema": 10513,
-  "links_externos_por_tema": 290,
-  "marcadores": 1202,
-  "artes": 132,
+  "links_internos_por_tema": 12101,
+  "links_externos_por_tema": 257,
+  "marcadores": 213,
+  "artes": 126,
   "revisao": "REVISAO-DA-EDICAO.md",
-  "descricao": "O Guia passa a seguir as regras da R81 e traz a criação de inimigos por categoria, com tabelas por nível, Ações de Chefe e três fichas prontas."
+  "descricao": "O Guia inteiro foi reescrito em uma linguagem mais corrida e a criação de inimigos ganhou atributos, alcance, golpe especial, Domínio sem dano, perfis prontos e um passo a passo."
 }

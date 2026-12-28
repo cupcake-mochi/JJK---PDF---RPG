@@ -1,11 +1,16 @@
-Guia do Mestre · Edição 249 · 27 de dezembro de 2026
+Guia do Mestre · Edição 250 · 28 de dezembro de 2026
 
-O Guia agora segue as regras da R81 do Livro de Regras. Os trechos que mudaram tratam da dificuldade Extrema (p. 206 e 296), dos custos da maldição domada (p. 92, 140, 467, 485 e 520), da morte do invocador (p. 140, 486 e 521), do Cofre da Família (p. 123 e 444) e da proteção contra a Expansão Incompleta (p. 77 e 410).
+O Guia inteiro foi reescrito em uma linguagem mais corrida, com o motivo de cada regra junto dela, e continua seguindo as regras da R81 do Livro de Regras.
 
-A criação de inimigos, no capítulo 6 (p. 61 a 102), usa categorias, tabelas por nível e Ações de Chefe. O caso 106 (p. 275) traz três fichas prontas.
+A criação de inimigos, no capítulo 6 (p. 87 a 137), mudou de regra. Agora você distribui os atributos da criatura (p. 93 a 96), e o Ataque, a CD, a Defesa e os PV saem deles. O capítulo também traz:
 
-A edição 249 completa esse capítulo. Ela define quantas habilidades especiais um inimigo pode ter (p. 72), dá aos feitiços dele o dano da tabela do inimigo e a Classe máxima por nível (p. 83), ensina o preço de uma característica criada pelo mestre e traz 12 prontas (p. 82). Também mostra o que pode mudar em uma ficha pronta (p. 62) e trata das defesas fortes (p. 79) e da fuga (p. 96).
+- golpe especial com três limites de uso, para um alvo ou em área (p. 105);
+- o preço de cada efeito extra em colunas de dano, sem conta (p. 106);
+- o que muda em atacar de perto, a 3, 18, 36 ou 90 metros (p. 107);
+- quando usar um golpe ou um feitiço (p. 109);
+- Expansão de Domínio com e sem dano (p. 111 e 112);
+- cinco perfis prontos (p. 124) e um passo a passo que monta uma criatura do zero (p. 125 a 127).
 
-As citações do Livro de Regras usam o nome da seção, que continua valendo quando a paginação muda. Desde a edição 248, o Guia acompanha os títulos mais curtos que o Livro ganhou em 27 de dezembro.
+As três fichas prontas do caso 106 já usam a regra nova. As criaturas das aventuras, como o Amontoado, o Carregador e o Sineiro, mantêm os números próprios. As fichas do Livro de Inimigos ainda seguem a conta anterior e podem ser usadas como estão.
 
-As edições clara e noturna têm 548 páginas, com a mesma paginação e os mesmos links. As seis folhas para a mesa abrem o Guia claro quando os dois arquivos estão na mesma pasta, com os nomes originais.
+As edições clara e noturna têm 572 páginas, com a mesma paginação e os mesmos links. As folhas para a mesa agora ocupam oito páginas.

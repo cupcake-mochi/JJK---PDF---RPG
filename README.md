@@ -12,11 +12,11 @@ Os dois arquivos são publicados pela Vercel a partir da branch `main` deste rep
 
 ## Guia do Mestre
 
-O Guia tem 548 páginas por edição e segue as regras da R81. O capítulo 6 ensina a criar inimigos por categoria, com tabelas por nível, Ações de Chefe e características prontas, e o caso 106 traz três fichas prontas. As mudanças estão em [`guia/REVISAO-DA-EDICAO.md`](guia/REVISAO-DA-EDICAO.md).
+O Guia tem 572 páginas por edição e segue as regras da R81. O capítulo 6 ensina a criar inimigos por categoria e atributos, com tabelas por nível, golpes especiais, perfis prontos e um passo a passo, e o caso 106 traz três fichas prontas. As mudanças estão em [`guia/REVISAO-DA-EDICAO.md`](guia/REVISAO-DA-EDICAO.md).
 
 - [Guia do Mestre em PDF, versão clara](https://ciclo-maldito.vercel.app/mestre).
 - [Guia do Mestre em PDF, versão noturna](https://ciclo-maldito.vercel.app/mestre/noturno).
-- [Fichas para a mesa](https://ciclo-maldito.vercel.app/mestre/folhas), com seis páginas para impressão. Para abrir os links entre os arquivos, salve as fichas e o Guia claro na mesma pasta, com os nomes originais.
+- [Fichas para a mesa](https://ciclo-maldito.vercel.app/mestre/folhas), com oito páginas para impressão.
 
 ### Edições anteriores
 
