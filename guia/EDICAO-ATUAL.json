@@ -1,16 +1,16 @@
 {
-  "edicao": 250,
+  "edicao": 251,
   "data": "2026-12-28",
   "titulo": "Ciclo Maldito — Guia do Mestre",
-  "paginas": 572,
+  "paginas": 573,
   "referencia_de_regras": "Livro de Regras R81 e R82",
   "edicao_visual": "Ouro Velho",
   "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "cc51d4a1621f67fec0674848c6ad3bb6df0d11ce7f7ec9d81d3ddc17f8345f88",
+  "sha256": "96fe0a8b9c48a628ee23bbd8c6c88ca69b4fa114a954108bbaf6e8b98fec52ad",
   "url": "https://ciclo-maldito.vercel.app/mestre",
   "noturno": {
     "pdf": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
-    "sha256": "41721dcfb0dde1e8c76c08dc397b59b33a10ed94bce447b8edfdb29fced2ce15",
+    "sha256": "a78b8b881f9b363604a354ec211778d5ba2ae25454149367fa19715d1c3b2e4f",
     "url": "https://ciclo-maldito.vercel.app/mestre/noturno"
   },
   "folhas": {
@@ -19,10 +19,17 @@
     "url": "https://ciclo-maldito.vercel.app/mestre/folhas",
     "paginas": 8
   },
-  "links_internos_por_tema": 12101,
-  "links_externos_por_tema": 257,
-  "marcadores": 213,
-  "artes": 126,
+  "links_internos_por_tema": 12121,
+  "links_externos_por_tema": 273,
+  "marcadores": 214,
+  "artes": 127,
   "revisao": "REVISAO-DA-EDICAO.md",
-  "descricao": "O Guia inteiro foi reescrito em uma linguagem mais corrida e a criação de inimigos ganhou atributos, alcance, golpe especial, Domínio sem dano, perfis prontos e um passo a passo."
+  "descricao": "Os mapas das aventuras e dos casos agora são ilustrados, em escala e com o rosto de cada personagem. O Guia também ganhou uma página de agradecimentos.",
+  "mapas": {
+    "pecas": "DnDungeon Overhaul (amostra gratuita)",
+    "autoria": "Saki",
+    "fonte": "https://dndungeon.com",
+    "licenca": "CC BY-NC-SA 4.0",
+    "vale_para": "os cenários dos mapas, sem os rostos"
+  }
 }

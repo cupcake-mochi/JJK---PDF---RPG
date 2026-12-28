@@ -2,7 +2,7 @@
 
 Material de mesa de um sistema de RPG de Jujutsu Kaisen, para um server de guilda com **5 a 7 mestres ativos** e **personagem persistente entre mesas**. Material de fã, gratuito, sem fins comerciais.
 
-**Livro atual: Ciclo Maldito R82 · F1 Carmim**, em **21 capítulos e 592 páginas por edição**. A Clara usa papel marfim e destaques em carmim. A Noturna usa fundo escuro, com texto marfim e navegação dourada. As duas edições compartilham a capa de Suguru Geto e a mesma paginação. A [R82](livro/MUDANCAS-R82.md) deixa as explicações mais corridas, sem mudar regra nem página. A [R81](livro/REVISAO-R81.json) reescreve o livro inteiro em texto corrido e responde às dúvidas de regra da R80, reunidas em [Mudanças de regra](livro/MUDANCAS-R81.md).
+**Livro atual: Ciclo Maldito R82 · F1 Carmim**, em **21 capítulos e 593 páginas por edição**. A Clara usa papel marfim e destaques em carmim. A Noturna usa fundo escuro, com texto marfim e navegação dourada. As duas edições compartilham a capa de Suguru Geto e a mesma paginação. A [R82](livro/MUDANCAS-R82.md) deixa as explicações mais corridas, sem mudar regra nem página. A [R81](livro/REVISAO-R81.json) reescreve o livro inteiro em texto corrido e responde às dúvidas de regra da R80, reunidas em [Mudanças de regra](livro/MUDANCAS-R81.md).
 
 - [Ler a versão clara](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf).
 - [Ler a versão noturna](https://ciclo-maldito.vercel.app/noturno).
@@ -12,7 +12,7 @@ Os dois arquivos são publicados pela Vercel a partir da branch `main` deste rep
 
 ## Guia do Mestre
 
-O Guia tem 572 páginas por edição e segue as regras do livro atual. O capítulo 6 ensina a criar inimigos por categoria e atributos, com tabelas por nível, golpes especiais, perfis prontos e um passo a passo, e o caso 106 traz três fichas prontas. As mudanças estão em [`guia/REVISAO-DA-EDICAO.md`](guia/REVISAO-DA-EDICAO.md).
+O Guia tem 573 páginas por edição e segue as regras do livro atual. O capítulo 6 ensina a criar inimigos por categoria e atributos, com tabelas por nível, golpes especiais, perfis prontos e um passo a passo, e o caso 106 traz três fichas prontas. As mudanças estão em [`guia/REVISAO-DA-EDICAO.md`](guia/REVISAO-DA-EDICAO.md).
 
 - [Guia do Mestre em PDF, versão clara](https://ciclo-maldito.vercel.app/mestre).
 - [Guia do Mestre em PDF, versão noturna](https://ciclo-maldito.vercel.app/mestre/noturno).

@@ -1,17 +1,24 @@
 {
   "revisao": "R82",
-  "paginas": 592,
+  "paginas": 593,
   "edicao_visual": "F1 Carmim · rodada 33",
   "publicada_em": "2026-12-28",
   "mini_sumarios": 21,
-  "marcadores": 207,
-  "links_internos_por_tema": 12387,
-  "links_externos_por_tema": 15,
+  "marcadores": 208,
+  "links_internos_por_tema": 12399,
+  "links_externos_por_tema": 17,
   "base": "R81",
   "capitulos": 21,
-  "descricao": "A R82 reescreve as explicações do livro em uma linguagem mais corrida, no mesmo estilo do Guia do Mestre. Nenhuma regra mudou e as páginas são as mesmas da R81.",
+  "descricao": "A R82 reescreve as explicações do livro em uma linguagem mais corrida, no mesmo estilo do Guia do Mestre. Nenhuma regra mudou e as páginas são as mesmas da R81, com uma a mais no fim para os agradecimentos.",
   "sha256": {
-    "claro": "feba88a38a3aaf9dcf1d4d983b45808a14836666fe3195c9fc26fdc7b82e3a97",
-    "noturno": "131e7808d4198c7fddd06c2c097fab32d8e08f63926c22730c9c717c35c3a0ed"
+    "claro": "9ca9051d876f5ee91113f8c283a468b7a3db6f279bb7d0c4598701956c422391",
+    "noturno": "84e2949e6568c367342287d050a01c96f340778406e8f1ea1e73c92af29769b6"
+  },
+  "mapas": {
+    "pecas": "DnDungeon Overhaul (amostra gratuita)",
+    "autoria": "Saki",
+    "fonte": "https://dndungeon.com",
+    "licenca": "CC BY-NC-SA 4.0",
+    "vale_para": "os cenários dos mapas, sem os rostos"
   }
 }

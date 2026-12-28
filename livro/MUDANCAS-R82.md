@@ -11,7 +11,13 @@ A R82 reescreve as explicações do livro em uma linguagem mais corrida, no mesm
 
 ## As páginas
 
-O livro continua com 592 páginas e cada assunto está na mesma página de antes. Os links antigos para uma página da R81 abrem no lugar certo.
+Cada assunto está na mesma página de antes. O livro ganhou uma página no fim, a 593, com os agradecimentos. Os links antigos para uma página da R81 abrem no lugar certo.
+
+## Os mapas
+
+- As figuras de tamanho (p. 33), de altura (p. 34) e do resgate de Kaori (p. 84) agora são mapas ilustrados, com o rosto de cada personagem.
+- A p. 329 mostra a Linha, a Explosão, a Aura e o Cone no mapa, com as medidas e o ponto de onde cada área sai.
+- Os cenários foram montados com a amostra gratuita do [DnDungeon Overhaul](https://dndungeon.com), de Saki, e seguem a mesma licença da amostra, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). A licença vale para os cenários, sem os rostos.
 
 ## Correções
 

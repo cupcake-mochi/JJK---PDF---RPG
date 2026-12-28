@@ -1,4 +1,12 @@
-Guia do Mestre · Edição 250 · 28 de dezembro de 2026
+Guia do Mestre · Edição 251 · 28 de dezembro de 2026
+
+Os nove mapas do Guia agora são ilustrados, em escala, com quadrados de 1,5 m e o rosto de cada personagem: a planta do anexo (p. 14), o canal (p. 54), o depósito do Carregador (p. 338), a passarela (p. 352), o portão (p. 361), o salão do Sineiro (p. 376), Toru e Sayo (p. 388), o arquivo (p. 398) e a sala de conservação (p. 404). As medidas e as posições são as de antes e nenhuma regra mudou.
+
+A p. 571 traz os agradecimentos, e os créditos das artes passaram para as p. 572 e 573. Os outros assuntos continuam na mesma página.
+
+Os cenários foram montados com a amostra gratuita do [DnDungeon Overhaul](https://dndungeon.com), de Saki, e seguem a mesma licença da amostra, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). A licença vale para os cenários, sem os rostos.
+
+## Edição 250
 
 O Guia inteiro foi reescrito em uma linguagem mais corrida, com o motivo de cada regra junto dela, e continua seguindo as regras da R81 do Livro de Regras.
 
@@ -13,4 +21,4 @@ A criação de inimigos, no capítulo 6 (p. 87 a 137), mudou de regra. Agora voc
 
 As três fichas prontas do caso 106 já usam a regra nova. As criaturas das aventuras, como o Amontoado, o Carregador e o Sineiro, mantêm os números próprios. As fichas do Livro de Inimigos ainda seguem a conta anterior e podem ser usadas como estão.
 
-As edições clara e noturna têm 572 páginas, com a mesma paginação e os mesmos links. As folhas para a mesa agora ocupam oito páginas.
+As edições clara e noturna tinham 572 páginas, com a mesma paginação e os mesmos links. As folhas para a mesa agora ocupam oito páginas.
