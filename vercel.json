@@ -3,27 +3,27 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "/livro/Ciclo-Maldito-Livro-de-Regras.pdf",
+      "destination": "/livro/r83/Ciclo-Maldito-Livro-de-Regras.pdf",
       "permanent": false
     },
     {
       "source": "/noturno",
-      "destination": "/livro/Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
+      "destination": "/livro/r83/Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
       "permanent": false
     },
     {
       "source": "/mestre",
-      "destination": "/guia/Ciclo-Maldito-Guia-do-Mestre.pdf",
+      "destination": "/guia/252/Ciclo-Maldito-Guia-do-Mestre.pdf",
       "permanent": false
     },
     {
       "source": "/mestre/noturno",
-      "destination": "/guia/Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
+      "destination": "/guia/252/Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
       "permanent": false
     },
     {
       "source": "/guia",
-      "destination": "/guia/Ciclo-Maldito-Guia-do-Mestre.pdf",
+      "destination": "/guia/252/Ciclo-Maldito-Guia-do-Mestre.pdf",
       "permanent": false
     },
     {

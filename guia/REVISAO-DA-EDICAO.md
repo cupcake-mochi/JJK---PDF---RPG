@@ -1,4 +1,8 @@
-Guia do Mestre · Edição 251 · 28 de dezembro de 2026
+Guia do Mestre · Edição 252 · 28 de dezembro de 2026
+
+O Guia passou de 573 para 445 páginas, com a letra em 10,3 pontos e um assunto logo depois do outro. Nenhuma regra mudou e nenhum texto foi cortado. As aberturas, as fichas e os mapas continuam, e parte das artes ficou menor. Os números de página mudaram; o sumário, o índice e os links seguem a numeração nova.
+
+## Edição 251
 
 Os nove mapas do Guia agora são ilustrados, em escala, com quadrados de 1,5 m e o rosto de cada personagem: a planta do anexo (p. 14), o canal (p. 54), o depósito do Carregador (p. 338), a passarela (p. 352), o portão (p. 361), o salão do Sineiro (p. 376), Toru e Sayo (p. 388), o arquivo (p. 398) e a sala de conservação (p. 404). As medidas e as posições são as de antes e nenhuma regra mudou.
 

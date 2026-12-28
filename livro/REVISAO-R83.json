@@ -1,0 +1,24 @@
+{
+  "revisao": "R83",
+  "paginas": 423,
+  "edicao_visual": "F1 Carmim · rodada 33",
+  "publicada_em": "2026-12-28",
+  "mini_sumarios": 21,
+  "marcadores": 214,
+  "links_internos_por_tema": 8050,
+  "links_externos_por_tema": 17,
+  "base": "R82",
+  "capitulos": 21,
+  "descricao": "A R83 traz o mesmo texto e as mesmas regras da R82 em 423 páginas, no lugar de 593. As Melhorias agora ficam reunidas por Família.",
+  "sha256": {
+    "claro": "98405505d83a919c7a7e77cab1ddd687aa851968bd1a3561cf8fcf1dbf14ccd6",
+    "noturno": "51ec2690b1dcb423f81cf94106994ea66462d17cabb50f1b1a50c0f08e5da348"
+  },
+  "mapas": {
+    "pecas": "DnDungeon Overhaul (amostra gratuita)",
+    "autoria": "Saki",
+    "fonte": "https://dndungeon.com",
+    "licenca": "CC BY-NC-SA 4.0",
+    "vale_para": "os cenários dos mapas, sem os rostos"
+  }
+}

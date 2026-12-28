@@ -19,6 +19,10 @@ Na Técnica Marcial, a mesma regra vale para as Rupturas. A Técnica Máxima man
 
 A regra está nas páginas [352](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf#page=352), [437](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf#page=437) e [552](https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf#page=552) do livro.
 
+## O que mudou da R82 para a R83?
+
+Só a diagramação. O livro foi de 593 para 423 páginas, sem mudar regra nem cortar explicação, e as Melhorias ficaram reunidas por Família. Os números de página mudaram. Os links desta página ainda abrem a R82. Veja [o que mudou no livro](MUDANCAS-R83.md).
+
 ## O que mudou da R81 para a R82?
 
 Só a escrita. As explicações ficaram mais corridas e nenhuma regra mudou, por isso sua ficha continua valendo. As páginas são as mesmas. Veja [o que mudou no livro](MUDANCAS-R82.md).
@@ -29,4 +33,4 @@ O livro foi reescrito e algumas regras ganharam resposta. A lista completa, com 
 
 ## E o Guia do Mestre?
 
-O [Guia do Mestre atual](https://ciclo-maldito.vercel.app/mestre) segue as regras deste livro e tem um capítulo inteiro para criar inimigos, a partir da p. 87.
+O [Guia do Mestre atual](https://ciclo-maldito.vercel.app/mestre) segue as regras deste livro e tem um capítulo inteiro para criar inimigos, a partir da p. 62.

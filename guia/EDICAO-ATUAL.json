@@ -1,16 +1,16 @@
 {
-  "edicao": 251,
+  "edicao": 252,
   "data": "2026-12-28",
   "titulo": "Ciclo Maldito — Guia do Mestre",
-  "paginas": 573,
-  "referencia_de_regras": "Livro de Regras R81 e R82",
+  "paginas": 445,
+  "referencia_de_regras": "Livro de Regras R81, R82 e R83",
   "edicao_visual": "Ouro Velho",
-  "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
-  "sha256": "96fe0a8b9c48a628ee23bbd8c6c88ca69b4fa114a954108bbaf6e8b98fec52ad",
+  "pdf": "252/Ciclo-Maldito-Guia-do-Mestre.pdf",
+  "sha256": "79d3b595c60e56506309ef3454a471bd5adff022e4728339af3b1b838c702893",
   "url": "https://ciclo-maldito.vercel.app/mestre",
   "noturno": {
-    "pdf": "Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
-    "sha256": "a78b8b881f9b363604a354ec211778d5ba2ae25454149367fa19715d1c3b2e4f",
+    "pdf": "252/Ciclo-Maldito-Guia-do-Mestre-Noturno.pdf",
+    "sha256": "79bed33ac31e74735a6d20d3d41bb4b639dceb147d56b00eadfd825a9456be4b",
     "url": "https://ciclo-maldito.vercel.app/mestre/noturno"
   },
   "folhas": {
@@ -19,17 +19,23 @@
     "url": "https://ciclo-maldito.vercel.app/mestre/folhas",
     "paginas": 8
   },
-  "links_internos_por_tema": 12121,
-  "links_externos_por_tema": 273,
-  "marcadores": 214,
-  "artes": 127,
+  "links_internos_por_tema": 9280,
+  "links_externos_por_tema": 264,
+  "marcadores": 215,
+  "artes": 118,
   "revisao": "REVISAO-DA-EDICAO.md",
-  "descricao": "Os mapas das aventuras e dos casos agora são ilustrados, em escala e com o rosto de cada personagem. O Guia também ganhou uma página de agradecimentos.",
+  "descricao": "O mesmo Guia em 445 páginas, no lugar de 573: letra 10,3 e assuntos em sequência, sem cortar texto.",
   "mapas": {
     "pecas": "DnDungeon Overhaul (amostra gratuita)",
     "autoria": "Saki",
     "fonte": "https://dndungeon.com",
     "licenca": "CC BY-NC-SA 4.0",
     "vale_para": "os cenários dos mapas, sem os rostos"
+  },
+  "edicao_anterior": {
+    "edicao": 251,
+    "paginas": 573,
+    "pdf": "Ciclo-Maldito-Guia-do-Mestre.pdf",
+    "motivo": "A R82 do Livro abre o Guia por número de página."
   }
 }

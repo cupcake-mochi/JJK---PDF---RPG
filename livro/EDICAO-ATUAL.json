@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R82",
-  "paginas": 593,
-  "revisado_em": "2026-12-28T15:15:36-03:00",
+  "revisao": "R83",
+  "paginas": 423,
+  "revisado_em": "2026-12-28T19:37:33-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -10,25 +10,25 @@
     "projeto": "ciclo-maldito"
   },
   "claro": {
-    "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "9ca9051d876f5ee91113f8c283a468b7a3db6f279bb7d0c4598701956c422391",
-    "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf",
-    "bytes": 94406975,
+    "arquivo": "r83/Ciclo-Maldito-Livro-de-Regras.pdf",
+    "sha256": "98405505d83a919c7a7e77cab1ddd687aa851968bd1a3561cf8fcf1dbf14ccd6",
+    "url": "https://ciclo-maldito.vercel.app/livro/r83/Ciclo-Maldito-Livro-de-Regras.pdf",
+    "bytes": 70667735,
     "paleta": "Marfim e carmim"
   },
   "noturno": {
-    "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
+    "arquivo": "r83/Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Preto quente, marfim, carmim e dourado",
-    "sha256": "84e2949e6568c367342287d050a01c96f340778406e8f1ea1e73c92af29769b6",
-    "url": "https://ciclo-maldito.vercel.app/noturno",
-    "bytes": 93566639
+    "sha256": "51ec2690b1dcb423f81cf94106994ea66462d17cabb50f1b1a50c0f08e5da348",
+    "url": "https://ciclo-maldito.vercel.app/livro/r83/Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
+    "bytes": 70202236
   },
-  "conteudo": "A R82 reescreve as explicações do livro em uma linguagem mais corrida, no mesmo estilo do Guia do Mestre. Nenhuma regra mudou e as páginas são as mesmas da R81, com uma a mais no fim para os agradecimentos.",
+  "conteudo": "A R83 traz o mesmo texto e as mesmas regras da R82 em 423 páginas, no lugar de 593. As Melhorias agora ficam reunidas por Família.",
   "mini_sumarios": 21,
   "edicao_visual": "F1 Carmim · rodada 33",
   "publicada_em": "2026-12-28",
-  "marcadores": 208,
-  "links_internos_por_tema": 12399,
+  "marcadores": 214,
+  "links_internos_por_tema": 8050,
   "links_externos_por_tema": 17,
   "notas_da_edicao": "EDICAO-CARMIM.md",
   "capa": {
@@ -40,14 +40,21 @@
   "mudancas_de_regra": "MUDANCAS-R81.md",
   "ultimo_ajuste": {
     "data": "2026-12-28",
-    "descricao": "Mapas ilustrados nas p. 33, 34 e 84, figura das Formas na p. 329 e página de agradecimentos na p. 593. Nenhuma regra mudou."
+    "descricao": "Nova diagramação, com letra 10,3, assuntos em sequência e Catálogo de criação por Família. Os números de página mudaram."
   },
-  "mudancas": "MUDANCAS-R82.md",
+  "mudancas": "MUDANCAS-R83.md",
   "mapas": {
     "pecas": "DnDungeon Overhaul (amostra gratuita)",
     "autoria": "Saki",
     "fonte": "https://dndungeon.com",
     "licenca": "CC BY-NC-SA 4.0",
     "vale_para": "os cenários dos mapas, sem os rostos"
+  },
+  "edicao_anterior": {
+    "revisao": "R82",
+    "paginas": 593,
+    "claro": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf",
+    "noturno": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
+    "motivo": "O bot Guias do Ciclo e links antigos abrem a R82 pelo número da página."
   }
 }
