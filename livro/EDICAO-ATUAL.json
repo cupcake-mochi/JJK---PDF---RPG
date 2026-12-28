@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
-  "revisao": "R81",
+  "revisao": "R82",
   "paginas": 592,
-  "revisado_em": "2026-12-27T13:27:24-03:00",
+  "revisado_em": "2026-12-28T10:38:15-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,25 +11,25 @@
   },
   "claro": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "39b8bc542461d15bf96e52f5fafe9eceeb914ff57a2835b5bcb46f8281dec5c6",
+    "sha256": "feba88a38a3aaf9dcf1d4d983b45808a14836666fe3195c9fc26fdc7b82e3a97",
     "url": "https://ciclo-maldito.vercel.app/livro/Ciclo-Maldito-Livro-de-Regras.pdf",
-    "bytes": 89438027,
+    "bytes": 91662456,
     "paleta": "Marfim e carmim"
   },
   "noturno": {
     "arquivo": "Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Preto quente, marfim, carmim e dourado",
-    "sha256": "664834d0fd208735275b0128c66d4a157090d444dff0db03f07a36bc808dce0d",
+    "sha256": "131e7808d4198c7fddd06c2c097fab32d8e08f63926c22730c9c717c35c3a0ed",
     "url": "https://ciclo-maldito.vercel.app/noturno",
-    "bytes": 89042391
+    "bytes": 91241646
   },
-  "conteudo": "A R81 reescreve o livro em texto corrido e fecha as dúvidas de regra listadas em MUDANCAS-R81.md. Preços, dados e custos seguem os da R80. A recarga das Liberações Máximas está nas p. 352, 437 e 552.",
+  "conteudo": "A R82 reescreve as explicações do livro em uma linguagem mais corrida, no mesmo estilo do Guia do Mestre. Nenhuma regra mudou e as páginas são as mesmas da R81.",
   "mini_sumarios": 21,
-  "edicao_visual": "F1 Carmim · rodada 32",
-  "publicada_em": "2026-12-26",
+  "edicao_visual": "F1 Carmim · rodada 33",
+  "publicada_em": "2026-12-28",
   "marcadores": 207,
-  "links_internos_por_tema": 12401,
-  "links_externos_por_tema": 17,
+  "links_internos_por_tema": 12387,
+  "links_externos_por_tema": 15,
   "notas_da_edicao": "EDICAO-CARMIM.md",
   "capa": {
     "personagem": "Suguru Geto",
@@ -39,7 +39,8 @@
   },
   "mudancas_de_regra": "MUDANCAS-R81.md",
   "ultimo_ajuste": {
-    "data": "2026-12-27",
-    "descricao": "89 títulos ficaram mais curtos nas páginas, nas abas, nas aberturas de capítulo e nas citações. A lista lateral do PDF traz só parte, capítulo e seção principal, com as Trilhas dentro de cada Caminho. No mesmo dia, foram corrigidos os espaços entre títulos, caixas e tabelas, e a tabela de Formas passou para a p. 328. Nenhuma regra mudou."
-  }
+    "data": "2026-12-28",
+    "descricao": "As explicações dos capítulos 2 a 20 foram reescritas e as citações do Guia do Mestre nas p. 530 e 562 abrem a edição atual dele. Nenhuma regra mudou."
+  },
+  "mudancas": "MUDANCAS-R82.md"
 }
