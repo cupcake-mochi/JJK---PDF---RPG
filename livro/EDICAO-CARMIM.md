@@ -1,6 +1,6 @@
 # Ciclo Maldito · Edição Carmim
 
-A R83 mantém a capa e o desenho da edição Carmim em uma diagramação mais compacta. A versão clara e a noturna têm os mesmos 21 capítulos em 423 páginas. O que mudou nesta edição está em [MUDANCAS-R83.md](MUDANCAS-R83.md); as mudanças de regra da edição anterior, em [MUDANCAS-R81.md](MUDANCAS-R81.md).
+A R83 mantém a capa e o desenho da edição Carmim em uma diagramação mais compacta. A versão clara e a noturna têm os mesmos 21 capítulos em 425 páginas. O que mudou nesta edição está em [MUDANCAS-R83.md](MUDANCAS-R83.md); as mudanças de regra da edição anterior, em [MUDANCAS-R81.md](MUDANCAS-R81.md).
 
 ## Capa e paleta
 

@@ -2,7 +2,7 @@
 
 Material de mesa de um sistema de RPG de Jujutsu Kaisen, para um server de guilda com **5 a 7 mestres ativos** e **personagem persistente entre mesas**. Material de fã, gratuito, sem fins comerciais.
 
-**Livro atual: Ciclo Maldito R83 · F1 Carmim**, em **21 capítulos e 423 páginas por edição**. A Clara usa papel marfim e destaques em carmim. A Noturna usa fundo escuro, com texto marfim e navegação dourada. As duas edições compartilham a capa de Suguru Geto e a mesma paginação. A [R83](livro/MUDANCAS-R83.md) reorganiza o livro em menos páginas, sem mudar regra nem cortar texto. A [R82](livro/MUDANCAS-R82.md) deixou as explicações mais corridas e continua no ar para os links que abrem por número de página. A [R81](livro/REVISAO-R81.json) reescreve o livro inteiro em texto corrido e responde às dúvidas de regra da R80, reunidas em [Mudanças de regra](livro/MUDANCAS-R81.md).
+**Livro atual: Ciclo Maldito R83 · F1 Carmim**, em **21 capítulos e 425 páginas por edição**. A Clara usa papel marfim e destaques em carmim. A Noturna usa fundo escuro, com texto marfim e navegação dourada. As duas edições compartilham a capa de Suguru Geto e a mesma paginação. A [R83](livro/MUDANCAS-R83.md) reorganiza o livro em menos páginas, sem mudar regra nem cortar texto. A [R82](livro/MUDANCAS-R82.md) deixou as explicações mais corridas e continua no ar para os links que abrem por número de página. A [R81](livro/REVISAO-R81.json) reescreve o livro inteiro em texto corrido e responde às dúvidas de regra da R80, reunidas em [Mudanças de regra](livro/MUDANCAS-R81.md).
 
 - [Ler a versão clara](https://ciclo-maldito.vercel.app).
 - [Ler a versão noturna](https://ciclo-maldito.vercel.app/noturno).

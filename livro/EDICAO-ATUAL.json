@@ -1,8 +1,8 @@
 {
   "livro": "Ciclo Maldito",
   "revisao": "R83",
-  "paginas": 423,
-  "revisado_em": "2026-12-28T19:37:33-03:00",
+  "paginas": 425,
+  "revisado_em": "2026-12-28T21:00:41-03:00",
   "fuso_do_projeto": "America/Sao_Paulo",
   "publicacao": {
     "origem": "main",
@@ -11,24 +11,24 @@
   },
   "claro": {
     "arquivo": "r83/Ciclo-Maldito-Livro-de-Regras.pdf",
-    "sha256": "98405505d83a919c7a7e77cab1ddd687aa851968bd1a3561cf8fcf1dbf14ccd6",
+    "sha256": "3fe1eec7b64ec4048516e0ffdfc56947223c5bb8eefb039bec25405335ffe4e5",
     "url": "https://ciclo-maldito.vercel.app/livro/r83/Ciclo-Maldito-Livro-de-Regras.pdf",
-    "bytes": 70667735,
+    "bytes": 70902062,
     "paleta": "Marfim e carmim"
   },
   "noturno": {
     "arquivo": "r83/Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
     "paleta": "Preto quente, marfim, carmim e dourado",
-    "sha256": "51ec2690b1dcb423f81cf94106994ea66462d17cabb50f1b1a50c0f08e5da348",
+    "sha256": "9fa847fd08c434e090c2db90b0969d95287b58c43f032357566ca55f34ec11ab",
     "url": "https://ciclo-maldito.vercel.app/livro/r83/Ciclo-Maldito-Livro-de-Regras-Noturno.pdf",
-    "bytes": 70202236
+    "bytes": 70436126
   },
-  "conteudo": "A R83 traz o mesmo texto e as mesmas regras da R82 em 423 páginas, no lugar de 593. As Melhorias agora ficam reunidas por Família.",
+  "conteudo": "A R83 traz o mesmo texto e as mesmas regras da R82 em 425 páginas, no lugar de 593. As Melhorias agora ficam reunidas por Família.",
   "mini_sumarios": 21,
   "edicao_visual": "F1 Carmim · rodada 33",
   "publicada_em": "2026-12-28",
   "marcadores": 214,
-  "links_internos_por_tema": 8050,
+  "links_internos_por_tema": 8081,
   "links_externos_por_tema": 17,
   "notas_da_edicao": "EDICAO-CARMIM.md",
   "capa": {
@@ -40,7 +40,7 @@
   "mudancas_de_regra": "MUDANCAS-R81.md",
   "ultimo_ajuste": {
     "data": "2026-12-28",
-    "descricao": "Nova diagramação, com letra 10,3, assuntos em sequência e Catálogo de criação por Família. Os números de página mudaram."
+    "descricao": "Devolve 78 títulos de habilidades, seções e termos do Glossário que tinham sumido na nova diagramação e põe de volta no lugar quatro tabelas e um trecho do Socorrista. Alguns números de página mudaram."
   },
   "mudancas": "MUDANCAS-R83.md",
   "mapas": {

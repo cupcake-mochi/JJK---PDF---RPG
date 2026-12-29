@@ -21,7 +21,7 @@ A regra está nas páginas [352](https://ciclo-maldito.vercel.app/livro/Ciclo-Ma
 
 ## O que mudou da R82 para a R83?
 
-Só a diagramação. O livro foi de 593 para 423 páginas, sem mudar regra nem cortar explicação, e as Melhorias ficaram reunidas por Família. Os números de página mudaram. Os links desta página ainda abrem a R82. Veja [o que mudou no livro](MUDANCAS-R83.md).
+Só a diagramação. O livro foi de 593 para 425 páginas, sem mudar regra nem cortar explicação, e as Melhorias ficaram reunidas por Família. Os números de página mudaram. Os links desta página ainda abrem a R82. Veja [o que mudou no livro](MUDANCAS-R83.md).
 
 ## O que mudou da R81 para a R82?
 
